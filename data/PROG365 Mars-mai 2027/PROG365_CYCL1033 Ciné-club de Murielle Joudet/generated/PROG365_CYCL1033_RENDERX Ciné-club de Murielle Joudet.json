@@ -1,0 +1,63 @@
+{
+  "textePresentation": "",
+  "sousCycles": [
+    {
+      "tri": 4,
+      "titreSousCycle": "Rencontres et conférences",
+      "items": [
+        {
+          "idConf": 38343,
+          "content": [
+            {
+              "idConf": 38343,
+              "titre": "Dialogue avec Murielle Joudet",
+              "typeConference": "Conférence"
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 230799,
+              "dateHeure": "2027-03-19T21:30:00",
+              "idSalle": "HL"
+            }
+          ]
+        },
+        {
+          "idConf": 38342,
+          "content": [
+            {
+              "idConf": 38342,
+              "titre": "Dialogue avec Murielle Joudet",
+              "typeConference": "Dialogue"
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231025,
+              "dateHeure": "2027-05-12T19:00:00",
+              "idSalle": "HL"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "syntheseAction": {
+    "Conférence": [
+      {
+        "titre": "Dialogue avec Murielle Joudet",
+        "dateHeure": "2027-03-19T21:30:00"
+      }
+    ],
+    "Séances avec dialogue": [
+      {
+        "mention": "avec Murielle Joudet et Jean-François Rauger",
+        "dateHeure": "2027-04-14T21:00:00"
+      },
+      {
+        "mention": "avec Murielle Joudet",
+        "dateHeure": "2027-05-12T19:00:00"
+      }
+    ]
+  }
+}

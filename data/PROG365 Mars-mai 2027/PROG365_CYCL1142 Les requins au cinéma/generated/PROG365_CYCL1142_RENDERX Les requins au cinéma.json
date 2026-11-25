@@ -1,9 +1,9 @@
 {
   "datesCycle": [
     "2027-03-31T20:00:00",
-    "2027-04-25T14:30:00"
+    "2027-05-07T20:30:00"
   ],
-  "textePresentation": "",
+  "textePresentation": "> En parallèle de notre grande exposition consacrée aux _Dents de la mer_, le chef-d'œuvre de Steven Spielberg, retour sur un sous-genre qui aura vu quelques auteurs apprivoiser la bête avec maestria (Howard Hawks, Samuel Fuller, Jaume Collet-Serra, Andrew Traucki...) ou d'autres s'y casser les dents et rejoindre les profondeurs réjouissantes du cinéma Bis.",
   "sousCycles": [
     {
       "tri": 2,
@@ -127,8 +127,8 @@
           ],
           "seances": [
             {
-              "idSeance": 231291,
-              "dateHeure": "2027-04-23T21:00:00",
+              "idSeance": 231834,
+              "dateHeure": "2027-05-07T20:30:00",
               "idSalle": "JE"
             }
           ]
@@ -326,6 +326,9 @@
               "realisateurs": "Jerry Hopper",
               "pays": "États-Unis",
               "annee": 1956,
+              "duree": 74,
+              "version": "",
+              "format": "",
               "generique": [
                 "Victor Mature",
                 "Karen Steele",
@@ -352,7 +355,7 @@
               "realisateurs": "Renny Harlin",
               "pays": "États-Unis",
               "annee": 1999,
-              "duree": 104,
+              "duree": 105,
               "version": "VOSTF",
               "format": "35 mm",
               "generique": [
@@ -394,37 +397,54 @@
           "seances": [
             {
               "idSeance": 229423,
+              "typeAssoc": 118,
               "dateHeure": "2027-04-14T19:00:00",
               "idSalle": "HL"
             }
           ]
         },
         {
-          "idFilm": 45137,
-          "content": [
+          "groupe": [
             {
               "idFilm": 45137,
-              "ordre": 1,
-              "titre": "Rencontres du troisième type",
-              "titreVo": "Close Encounters of the Third Kind",
-              "realisateurs": "Steven Spielberg",
-              "pays": "États-Unis",
-              "annee": 1977,
-              "duree": 137,
-              "version": "VOSTF",
-              "format": "DCP",
-              "generique": [
-                "Richard Dreyfuss",
-                "François Truffaut",
-                "Teri Garr"
+              "content": [
+                {
+                  "idFilm": 45137,
+                  "ordre": 1,
+                  "titre": "Rencontres du troisième type",
+                  "titreVo": "Close Encounters of the Third Kind",
+                  "realisateurs": "Steven Spielberg",
+                  "pays": "États-Unis",
+                  "annee": 1977,
+                  "duree": 137,
+                  "version": "VOSTF",
+                  "format": "DCP",
+                  "generique": [
+                    "Richard Dreyfuss",
+                    "François Truffaut",
+                    "Teri Garr"
+                  ]
+                }
               ]
-            }
-          ],
-          "seances": [
+            },
             {
-              "idSeance": 231787,
-              "dateHeure": "2027-04-25T14:30:00",
-              "idSalle": "HL"
+              "idEvenement": 38346,
+              "content": [
+                {
+                  "idConf": 38346,
+                  "ordre": 2,
+                  "titre": "Dialogue avec Matthieu Orléan",
+                  "typeConference": "Dialogue"
+                }
+              ],
+              "seances": [
+                {
+                  "idSeance": 231787,
+                  "typeAssoc": 118,
+                  "dateHeure": "2027-04-25T14:30:00",
+                  "idSalle": "HL"
+                }
+              ]
             }
           ]
         },
@@ -452,8 +472,8 @@
           ],
           "seances": [
             {
-              "idSeance": 229664,
-              "dateHeure": "2027-04-23T18:00:00",
+              "idSeance": 231833,
+              "dateHeure": "2027-05-07T18:30:00",
               "idSalle": "JE"
             }
           ]
@@ -528,6 +548,9 @@
               "realisateurs": "Roger Corman",
               "pays": "États-Unis",
               "annee": 1958,
+              "duree": 63,
+              "version": "VOSTF",
+              "format": "DCP",
               "generique": [
                 "Don Durant",
                 "Bill Cord",
@@ -546,5 +569,13 @@
       ]
     }
   ],
-  "syntheseAction": {}
+  "syntheseAction": {
+    "Séance avec dialogue": [
+      {
+        "titreFilms": "Rencontres du troisième type",
+        "mention": "avec Matthieu Orléan",
+        "dateHeure": "2027-04-25T14:30:00"
+      }
+    ]
+  }
 }

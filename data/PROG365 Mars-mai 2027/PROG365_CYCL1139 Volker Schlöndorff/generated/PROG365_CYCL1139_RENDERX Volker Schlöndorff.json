@@ -1,9 +1,9 @@
 {
   "datesCycle": [
     "2027-03-22T20:00:00",
-    "2027-04-11T19:30:00"
+    "2027-04-11T20:00:00"
   ],
-  "textePresentation": "> Volker Schlöndorff !",
+  "textePresentation": "> En sa présence<br>C'est un enfant de la Cinémathèque, qu'il fréquente ardemment dans les années 60, et l'un des piliers du « Nouveau Cinéma allemand » avec Wim Wenders, Margarethe von Trotta, Werner Herzog et Rainer Werner Fassbinder. S'il ausculte sans relâche l'histoire de son pays (_Diplomatie_), sa bascule dans le nazisme (_Les Désarrois de l'élève Törless_) puis le terrorisme (_Les Trois Vies de Rita Vogt_), Volker Schlöndorff est aussi célébré pour ses prestigieuses adaptations littéraires de Marcel Proust (_Un amour de Swann_), Arthur Miller (_Mort d'un commis voyageur_) ou encore Margaret Atwood (_La Servante écarlate_), ainsi pour que _Le Tambour_, extraordinaire Palme d'or en 1979.",
   "sousCycles": [
     {
       "tri": 2,
@@ -55,6 +55,11 @@
               "version": "VOSTF",
               "format": "DCP",
               "adaptation": "D'après le roman _Le Bois de Klara_ de Jenny Erpenbeck.",
+              "generique": [
+                "Martina Gedeck",
+                "Lars Eidinger",
+                "Susanne Wolff"
+              ],
               "isFocus": true,
               "miniTexte": "Une maison au bord d'un lac, près de Berlin, face aux bouleversements de l'histoire allemande, de l'hitlérisme à la réunification. Inspiré du roman de Jenny Erpenbeck, _Le Bois de Klara_ fait de ce lieu le témoin silencieux des destins qui s'y succèdent au gré des drames, des exils et des changements de régime. Schlöndorff renoue avec l'une des grandes préoccupations de son œuvre, le poids du nazisme et de ses héritages, pour sonder les blessures de l'Histoire et la persistance de la mémoire. Une fresque intime, présentée à Cannes en 2026."
             }
@@ -89,7 +94,7 @@
           "seances": [
             {
               "idSeance": 231272,
-              "dateHeure": "2027-04-01T20:30:00",
+              "dateHeure": "2027-04-01T18:00:00",
               "idSalle": "HL"
             }
           ]
@@ -109,6 +114,11 @@
               "version": "",
               "format": "35 mm",
               "adaptation": "D'après le roman _Colère en Louisiane_ de Ernest J. Gaines.",
+              "generique": [
+                "Louis Gossett Jr.",
+                "Richard Widmark",
+                "Holly Hunter"
+              ],
               "miniTexte": "Dans une plantation de Louisiane, un homme blanc est abattu et dix-huit vieillards noirs revendiquent tour à tour le meurtre pour faire bloc autour du coupable. Schlöndorff filme cette solidarité telle une manière de solder des décennies d'humiliations et de violences racistes. D'après Ernest J. Gaines, une fable humaniste sur la dignité retrouvée et la mémoire du Sud américain."
             }
           ],
@@ -137,6 +147,11 @@
               "version": "",
               "format": "",
               "adaptation": "D'après le roman _Le Coup de grâce_ de Marguerite Yourcenar.",
+              "generique": [
+                "Margarethe von Trotta",
+                "Matthias Habich",
+                "Rüdiger Kirschstein"
+              ],
               "isFocus": true,
               "miniTexte": "Durant la Première Guerre mondiale, des aristocrates et des officiers combattent les bolcheviks, tandis qu'une jeune femme s'obstine à aimer un homme qui la repousse. Chez Schlöndorff, la nouvelle de Marguerite Yourcenar se transforme en tragédie de l'orgueil et du désir contrarié, sur fond de guerre civile. La rigueur des compositions, les silences et les paysages désolés donnent à cette chronique d'un monde finissant une beauté âpre. À mesure que les positions politiques se radicalisent, la violence des sentiments rejoint celle des armes, jusqu'au geste fatal."
             }
@@ -150,36 +165,54 @@
           ]
         },
         {
-          "idFilm": 45243,
-          "content": [
+          "groupe": [
             {
               "idFilm": 45243,
-              "ordre": 1,
-              "titre": "Désarrois de l'élève Törless",
-              "art": "Les",
-              "titreVo": "Junge Törless",
-              "artVo": "Der",
-              "realisateurs": "Volker Schlöndorff",
-              "pays": "RFA-France",
-              "annee": 1966,
-              "duree": 87,
-              "version": "VOSTF",
-              "format": "DCP",
-              "adaptation": "D'après le roman _Les Désarrois de l'élève Törless_ de Robert Musil.",
-              "generique": [
-                "Mathieu Carrière",
-                "Marian Seidowsky",
-                "Bernd Tischer"
-              ],
-              "isFocus": true,
-              "miniTexte": "Dans un pensionnat austro-hongrois au début du XX<sup>e</sup> siècle, un élève surpris en train de voler devient le souffre-douleur de ses camarades, sous le regard troublé du jeune Törless. Pour son premier long métrage, Schlöndorff tire du roman de Robert Musil une réflexion implacable sur la soumission et la cruauté, servie par une mise en scène d'une grande sécheresse. Récompensé par le prix FIPRESCI à Cannes en 1966, le film enferme ses personnages dans un microcosme oppressant, dont la violence préfigure les mécanismes des régimes totalitaires."
-            }
-          ],
-          "seances": [
+              "content": [
+                {
+                  "idFilm": 45243,
+                  "ordre": 1,
+                  "titre": "Désarrois de l'élève Törless",
+                  "art": "Les",
+                  "titreVo": "Junge Törless",
+                  "artVo": "Der",
+                  "realisateurs": "Volker Schlöndorff",
+                  "pays": "RFA-France",
+                  "annee": 1966,
+                  "duree": 87,
+                  "version": "VOSTF",
+                  "format": "DCP",
+                  "adaptation": "D'après le roman _Les Désarrois de l'élève Törless_ de Robert Musil.",
+                  "generique": [
+                    "Mathieu Carrière",
+                    "Marian Seidowsky",
+                    "Bernd Tischer"
+                  ],
+                  "isFocus": true,
+                  "miniTexte": "Dans un pensionnat austro-hongrois au début du XX<sup>e</sup> siècle, un élève surpris en train de voler devient le souffre-douleur de ses camarades, sous le regard troublé du jeune Törless. Pour son premier long métrage, Schlöndorff tire du roman de Robert Musil une réflexion implacable sur la soumission et la cruauté, servie par une mise en scène d'une grande sécheresse. Récompensé par le prix FIPRESCI à Cannes en 1966, le film enferme ses personnages dans un microcosme oppressant, dont la violence préfigure les mécanismes des régimes totalitaires."
+                }
+              ]
+            },
             {
-              "idSeance": 231255,
-              "dateHeure": "2027-03-27T14:30:00",
-              "idSalle": "HL"
+              "idEvenement": 38173,
+              "content": [
+                {
+                  "idConf": 38173,
+                  "ordre": 2,
+                  "titre": "Volker Schlöndorff par Volker Schlöndorff, une leçon de cinéma",
+                  "typeConference": "Dialogue",
+                  "mentionAnimation": "Animée par XXXX",
+                  "miniTexte": "« Le numérique nous a libérés. On n'a plus besoin de s'impliquer autant dans l'artisanat purement technique, qui constituait autrefois une bonne partie de notre métier. On peut donc passer beaucoup plus de temps avec les acteurs, ce que je vis comme une libération. Il est bien plus facile qu'auparavant de travailler de manière libre, voire improvisée, parce que désormais, d'une certaine façon, tout est permis. Mais dans le même temps, le récit devient beaucoup plus important, car la seule manière de captiver le public, c'est par une histoire et des personnages, ce qui a toujours été vrai. Ça, ça n'a pas changé. » (Volker Schlöndorff)"
+                }
+              ],
+              "seances": [
+                {
+                  "idSeance": 231255,
+                  "typeAssoc": 118,
+                  "dateHeure": "2027-03-27T14:30:00",
+                  "idSalle": "HL"
+                }
+              ]
             }
           ]
         },
@@ -197,13 +230,18 @@
               "version": "",
               "format": "DCP",
               "adaptation": "D'après la pièce _Diplomatie_ de Cyril Gély.",
+              "generique": [
+                "André Dussollier",
+                "Niels Arestrup",
+                "Burghart Klaußner"
+              ],
               "miniTexte": "En août 1944, un consul suédois tente de sauver Paris de la destruction ordonnée par Hitler. D'après la pièce de Cyril Gély, Schlöndorff resserre l'Histoire aux dimensions d'un huis clos. Niels Arestrup et André Dussollier font de la parole une arme, dans un duel où se joue le sort de la capitale. César de la meilleure adaptation en 2015."
             }
           ],
           "seances": [
             {
               "idSeance": 229384,
-              "dateHeure": "2027-04-11T17:30:00",
+              "dateHeure": "2027-04-11T17:45:00",
               "idSalle": "GF"
             }
           ]
@@ -237,7 +275,7 @@
           "seances": [
             {
               "idSeance": 231271,
-              "dateHeure": "2027-04-01T18:00:00",
+              "dateHeure": "2027-04-01T20:30:00",
               "idSalle": "HL"
             }
           ]
@@ -256,6 +294,11 @@
               "duree": 115,
               "version": "VOSTF",
               "format": "35 mm",
+              "generique": [
+                "Margarethe von Trotta",
+                "Friedhelm Ptok",
+                "Martin Lüttge"
+              ],
               "miniTexte": "Divorcée et décidée à reprendre sa vie en main, Elisabeth découvre combien l'indépendance féminine demeure précaire dans la RFA du début des années 70. Au plus près de son héroïne, Schlöndorff confronte les aspirations à l'émancipation aux pesanteurs d'une société encore profondément patriarcale. Margarethe von Trotta donne toute sa force à cette chronique sèche et désenchantée, dont elle cosigne également le scénario."
             }
           ],
@@ -281,6 +324,9 @@
               "duree": 87,
               "version": "VOSTF",
               "format": "DCP",
+              "generique": [
+                "Tony Rinaudo"
+              ],
               "miniTexte": "Au Niger, l'agronome australien Tony Rinaudo découvre un réseau de racines capable de redonner vie aux terres arides. Pour son premier documentaire, Schlöndorff retrace une aventure humaine et écologique, qui met en lumière l'ingéniosité des agriculteurs africains et leur combat contre l'avancée du désert."
             }
           ],
@@ -370,6 +416,11 @@
               "duree": 90,
               "version": "",
               "format": "DCP",
+              "generique": [
+                "Léo-Paul Salmain",
+                "Marc Barbé",
+                "Ulrich Matthes"
+              ],
               "miniTexte": "En octobre 1941, l'assassinat d'un officier allemand à Nantes entraîne l'exécution d'otages français, parmi lesquels Guy Môquet, âgé de 17 ans. Schlöndorff retrace les heures qui précèdent leur mort et ausculte les rouages de la terreur nazie, nourrissant son récit de documents d'époque et des écrits d'Ernst Jünger."
             }
           ],
@@ -396,6 +447,11 @@
               "version": "",
               "format": "",
               "adaptation": "D'après le roman _Michael Kohlhaas_ de Heinrich von Kleist.",
+              "generique": [
+                "David Warner",
+                "Anna Karina",
+                "Thomas Holtzmann"
+              ],
               "miniTexte": "Au XVI<sup>e</sup> siècle, un marchand de chevaux victime d'un seigneur arbitraire prend les armes pour obtenir justice. Chez Volker Schlöndorff, la révolte imaginée par Heinrich von Kleist acquiert une dimension de western et résonne avec l'esprit contestataire de 1968."
             }
           ],
@@ -414,7 +470,6 @@
               "idFilm": 35396,
               "ordre": 1,
               "titre": "Mort d'un commis voyageur",
-              "art": "La",
               "titreVo": "Death of a Salesman",
               "realisateurs": "Volker Schlöndorff",
               "pays": "États-Unis",
@@ -423,6 +478,11 @@
               "version": "",
               "format": "",
               "adaptation": "D'après la pièce de théâtre _Mort d'un commis voyageur_ d'Arthur Miller.",
+              "generique": [
+                "Dustin Hoffman",
+                "Kate Reid",
+                "John Malkovich"
+              ],
               "miniTexte": "Voyageur de commerce vieillissant, Willy Loman s'accroche aux promesses d'une réussite qui lui échappe. Le cinéaste porte à l'écran la pièce d'Arthur Miller et confie à Dustin Hoffman un personnage brisé par le rêve américain. Un huis clos familial étouffant, récompensé par trois Emmy Awards."
             }
           ],
@@ -451,6 +511,11 @@
               "version": "",
               "format": "",
               "adaptation": "D'après le récit _Pfarrerblock 25487_ de Jean Bernard.",
+              "generique": [
+                "Ulrich Matthes",
+                "August Diehl",
+                "Hilmar Thate"
+              ],
               "miniTexte": "Libéré de Dachau pour neuf jours, un prêtre luxembourgeois doit convaincre son évêque de collaborer avec le régime nazi. D'après l'histoire vraie du père Jean Bernard, Schlöndorff met la foi à l'épreuve de la terreur et du chantage dans un affrontement implacable entre Ulrich Matthes et August Diehl."
             }
           ],
@@ -476,6 +541,11 @@
               "version": "",
               "format": "",
               "adaptation": "D'après le roman _Just Another Sucker_ de James Hadley Chase.",
+              "generique": [
+                "Woody Harrelson",
+                "Elisabeth Shue",
+                "Gina Gershon"
+              ],
               "miniTexte": "À peine sorti de prison, Harry Barber accepte de participer à un faux enlèvement contre rançon et se retrouve pris dans un engrenage criminel. Sous le soleil moite de Floride, _Palmetto_ rejoue les codes du film noir sur un mode sensuel et vénéneux, avec Woody Harrelson, piégé entre Elisabeth Shue et Gina Gershon."
             }
           ],
@@ -502,13 +572,18 @@
               "version": "VOSTF",
               "format": "DCP",
               "adaptation": "D'après le roman _Montauk_ de Max Frisch.",
+              "generique": [
+                "Stellan Skarsgård",
+                "Bronagh Gallagher",
+                "Nina Hoss"
+              ],
               "miniTexte": "De passage à New York pour présenter son nouveau roman, un écrivain revoit Rebecca, la femme qu'il a aimée et abandonnée des années plus tôt. Leur escapade à Montauk ravive le souvenir d'une histoire inachevée. Épaulé par Stellan Skarsgård et Nina Hoss, le cinéaste explore avec mélancolie les regrets et les illusions d'un amour que le temps n'a pas effacé."
             }
           ],
           "seances": [
             {
               "idSeance": 229385,
-              "dateHeure": "2027-04-11T19:30:00",
+              "dateHeure": "2027-04-11T20:00:00",
               "idSalle": "GF"
             }
           ]
@@ -526,8 +601,13 @@
               "annee": 1996,
               "duree": 118,
               "version": "",
-              "format": "",
+              "format": "35 mm",
               "adaptation": "D'après le roman _Le Roi des Aulnes_ de Michel Tournier.",
+              "generique": [
+                "John Malkovich",
+                "Armin Mueller-Stahl",
+                "Gottfried John"
+              ],
               "miniTexte": "Prisonnier français en Prusse-Orientale, Abel Tiffauges devient recruteur d'enfants pour une école d'élite nazie, fasciné par un monde dont il ne mesure que tardivement l'horreur. Schlöndorff entraîne _Le Roi des Aulnes_ de Michel Tournier vers le conte noir jais, qui tire son inquiétude de John Malkovich, épatant en ogre ambigu face aux tourments de la guerre."
             }
           ],
@@ -555,7 +635,13 @@
               "duree": 109,
               "version": "VOSTF",
               "format": "DCP",
-              "adaptation": "D'après le roman _La Servante écarlate_ de Margaret Atwood."
+              "adaptation": "D'après le roman _La Servante écarlate_ de Margaret Atwood.",
+              "generique": [
+                "Natasha Richardson",
+                "Faye Dunaway",
+                "Aidan Quinn"
+              ],
+              "miniTexte": "Dans une Amérique devenue théocratie totalitaire, les femmes fertiles sont réduites au rang de servantes chargées d'assurer la descendance des puissants. Trente ans avant sa célèbre adaptation télévisée avec Elizabeth Moss, le roman de Margaret Atwood trouve en Natasha Richardson une Offred vulnérable et déterminée, dans une réalité volontairement tangible, loin de toute abstraction futuriste."
             }
           ],
           "seances": [
@@ -572,7 +658,7 @@
             {
               "idFilm": 38297,
               "ordre": 1,
-              "titre": "Soudaine richesse des pauvres gens de Kombach",
+              "titre": "Soudaine Richesse des pauvres gens de Kombach",
               "art": "La",
               "titreVo": "Plötzliche Reichtum der armen Leute von Kombach",
               "artVo": "Der",
@@ -582,6 +668,11 @@
               "duree": 101,
               "version": "",
               "format": "",
+              "generique": [
+                "Reinhard Hauff",
+                "Georg Lehn",
+                "Karl-Josef Cramer"
+              ],
               "miniTexte": "En 1820, sept paysans misérables de Hesse décident d'attaquer la diligence transportant l'argent des impôts. Inspirée d'un fait réel, leur équipée devient une chronique mordante de la pauvreté et de l'injustice sociale, où le rêve d'une fortune soudaine se heurte bientôt à l'ordre établi."
             }
           ],
@@ -643,6 +734,11 @@
               "duree": 101,
               "version": "",
               "format": "",
+              "generique": [
+                "Bibiana Beglau",
+                "Richard Kropf",
+                "Martin Wuttke"
+              ],
               "miniTexte": "Militante d'extrême gauche passée dans la clandestinité, Rita Vogt trouve refuge en RDA sous une fausse identité, mais la chute du Mur menace sa nouvelle existence. À travers ce destin de femme, Schlöndorff revisite les désillusions politiques d'une Allemagne divisée, sous les traits de Bibiana Beglau, remarquable de fragilité et de conviction."
             }
           ],
@@ -667,6 +763,11 @@
               "duree": 105,
               "version": "",
               "format": "35 mm",
+              "generique": [
+                "Philippe Torreton",
+                "Ayanat Ksenbai",
+                "David Bennent"
+              ],
               "miniTexte": "Dans l'immensité des steppes kazakhes, un Français solitaire poursuit un voyage aux allures de fuite. Sa rencontre avec Ulzhan, une mystérieuse cavalière, donne une nouvelle direction à son errance. Une expédition mélancolique, proche du western contemplatif, qui emmène Philippe Torreton aux confins du monde."
             }
           ],
@@ -723,6 +824,11 @@
               "duree": 89,
               "version": "",
               "format": "",
+              "generique": [
+                "Senta Berger",
+                "Peter Ehrlich",
+                "Helmut Griem"
+              ],
               "miniTexte": "Lassée de son mariage avec un riche industriel, Ruth Halbfass entame une liaison avec le professeur de dessin de sa fille, bientôt mêlé à un projet d'assassinat. Une comédie criminelle aux accents chabroliens, qui égratigne la bonne société ouest-allemande et sa morale à géométrie variable."
             }
           ],
@@ -748,6 +854,11 @@
               "duree": 87,
               "version": "",
               "format": "35 mm",
+              "generique": [
+                "Anita Pallenberg",
+                "Werner Enke",
+                "Hans Peter Hallwachs"
+              ],
               "miniTexte": "Après avoir tué son amant, une jeune femme cherche deux complices pour l'aider à faire disparaître le corps. Sans s'embarrasser des conventions, Schlöndorff traite le fait divers avec la désinvolture d'une jeunesse pré-68, incarnée par une magnétique Anita Pallenberg. Sur une BO signée Brian Jones, un _road movie_ criminel et pop, traversé par l'insouciance et l'esprit de la Nouvelle Vague."
             }
           ],
@@ -775,6 +886,11 @@
               "version": "",
               "format": "",
               "adaptation": "D'après le roman _Homo Faber_ de Max Frisch.",
+              "generique": [
+                "Sam Shepard",
+                "Julie Delpy",
+                "Barbara Sukowa"
+              ],
               "miniTexte": "Rescapé d'un accident d'avion, un ingénieur solitaire rencontre une jeune femme en Grèce et noue avec elle une liaison au dénouement tragique. D'après le roman _Homo Faber_ de Max Frisch, le duo Sam Shepard / Julie Delpy illumine une méditation mélancolique sur le hasard et les illusions d'un homme persuadé de pouvoir maîtriser son existence."
             }
           ],
@@ -787,37 +903,14 @@
           ]
         }
       ]
-    },
-    {
-      "tri": 4,
-      "titreSousCycle": "Rencontres et conférences",
-      "items": [
-        {
-          "idConf": 38173,
-          "content": [
-            {
-              "idConf": 38173,
-              "titre": "Volker Schlöndorff par Volker Schlöndorff, une leçon de cinéma",
-              "typeConference": "Dialogue",
-              "mentionAnimation": "Animée par"
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 230801,
-              "dateHeure": "2027-03-27T16:30:00",
-              "idSalle": "HL"
-            }
-          ]
-        }
-      ]
     }
   ],
   "syntheseAction": {
     "Séance avec dialogue": [
       {
+        "titreFilms": "Les Désarrois de l'élève Törless",
         "mention": "Volker Schlöndorff par Volker Schlöndorff, une leçon de cinéma",
-        "dateHeure": "2027-03-27T16:30:00"
+        "dateHeure": "2027-03-27T14:30:00"
       }
     ]
   }

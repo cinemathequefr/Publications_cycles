@@ -186,7 +186,7 @@
         "ordre": 1,
         "idSeance": 231288,
         "idCopie": 32598,
-        "duree": 104,
+        "duree": 105,
         "version": "VOSTF",
         "format": "35 mm",
         "dateDebut": "2027-04-04T15:00:00.000Z"
@@ -255,7 +255,13 @@
     "items": [
       {
         "idFilm": 98505,
-        "ordre": 1
+        "ordre": 1,
+        "idSeance": 231223,
+        "idCopie": 32609,
+        "duree": 63,
+        "version": "VOSTF",
+        "format": "DCP",
+        "dateDebut": "2027-04-09T19:00:00.000Z"
       }
     ]
   },
@@ -270,6 +276,7 @@
       "Henri Langlois"
     ],
     "dureeSeance": 120,
+    "typeAssoc": 118,
     "items": [
       {
         "idFilm": 156022,
@@ -297,7 +304,13 @@
     "items": [
       {
         "idFilm": 33446,
-        "ordre": 1
+        "ordre": 1,
+        "idSeance": 229496,
+        "idCopie": 33000,
+        "duree": 74,
+        "version": "",
+        "format": "",
+        "dateDebut": "2027-04-16T16:30:00.000Z"
       }
     ]
   },
@@ -352,54 +365,6 @@
   {
     "idCategorie": 4328,
     "typeEvenement": 13,
-    "idEvenement": 37800,
-    "idSeance": 229664,
-    "dateHeure": "2027-04-23T18:00:00",
-    "idSalle": [
-      "JE",
-      "Jean Epstein"
-    ],
-    "dureeSeance": 120,
-    "items": [
-      {
-        "idFilm": 37165,
-        "ordre": 1,
-        "idSeance": 229664,
-        "idCopie": 32784,
-        "duree": 95,
-        "version": "VF",
-        "format": "35 mm",
-        "dateDebut": "2027-04-23T16:00:00.000Z"
-      }
-    ]
-  },
-  {
-    "idCategorie": 4328,
-    "typeEvenement": 13,
-    "idEvenement": 37789,
-    "idSeance": 231291,
-    "dateHeure": "2027-04-23T21:00:00",
-    "idSalle": [
-      "JE",
-      "Jean Epstein"
-    ],
-    "dureeSeance": 135,
-    "items": [
-      {
-        "idFilm": 156027,
-        "ordre": 1,
-        "idSeance": 231291,
-        "idCopie": 32589,
-        "duree": 96,
-        "version": "VOSTF",
-        "format": "DCP",
-        "dateDebut": "2027-04-23T19:00:00.000Z"
-      }
-    ]
-  },
-  {
-    "idCategorie": 4328,
-    "typeEvenement": 13,
     "idEvenement": 38043,
     "idSeance": 231787,
     "dateHeure": "2027-04-25T14:30:00",
@@ -408,6 +373,7 @@
       "Henri Langlois"
     ],
     "dureeSeance": 165,
+    "typeAssoc": 118,
     "items": [
       {
         "idFilm": 45137,
@@ -418,6 +384,72 @@
         "version": "VOSTF",
         "format": "DCP",
         "dateDebut": "2027-04-25T12:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "idCategorie": 4359,
+    "typeEvenement": 14,
+    "idEvenement": 38346,
+    "idSeance": 231787,
+    "dateHeure": "2027-04-25T14:30:00",
+    "idSalle": [
+      "HL",
+      "Henri Langlois"
+    ],
+    "dureeSeance": 60,
+    "typeAssoc": 118,
+    "items": [
+      {
+        "ordre": 2
+      }
+    ]
+  },
+  {
+    "idCategorie": 4328,
+    "typeEvenement": 13,
+    "idEvenement": 37800,
+    "idSeance": 231833,
+    "dateHeure": "2027-05-07T18:30:00",
+    "idSalle": [
+      "JE",
+      "Jean Epstein"
+    ],
+    "dureeSeance": 120,
+    "items": [
+      {
+        "idFilm": 37165,
+        "ordre": 1,
+        "idSeance": 231833,
+        "idCopie": 32784,
+        "duree": 95,
+        "version": "VF",
+        "format": "35 mm",
+        "dateDebut": "2027-05-07T16:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "idCategorie": 4328,
+    "typeEvenement": 13,
+    "idEvenement": 37789,
+    "idSeance": 231834,
+    "dateHeure": "2027-05-07T20:30:00",
+    "idSalle": [
+      "JE",
+      "Jean Epstein"
+    ],
+    "dureeSeance": 135,
+    "items": [
+      {
+        "idFilm": 156027,
+        "ordre": 1,
+        "idSeance": 231834,
+        "idCopie": 32589,
+        "duree": 96,
+        "version": "VOSTF",
+        "format": "DCP",
+        "dateDebut": "2027-05-07T18:30:00.000Z"
       }
     ]
   }

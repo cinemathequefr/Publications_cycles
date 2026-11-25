@@ -76,6 +76,78 @@
   {
     "idCategorie": 4341,
     "typeEvenement": 13,
+    "idEvenement": 37951,
+    "idSeance": 231887,
+    "dateHeure": "2027-04-10T14:30:00",
+    "idSalle": [
+      "HL",
+      "Henri Langlois"
+    ],
+    "dureeSeance": 150,
+    "items": [
+      {
+        "idFilm": 94860,
+        "ordre": 1,
+        "idSeance": 231887,
+        "idCopie": 32672,
+        "duree": 119,
+        "version": "VOSTF",
+        "format": "DCP",
+        "dateDebut": "2027-04-10T12:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "idCategorie": 4341,
+    "typeEvenement": 13,
+    "idEvenement": 37948,
+    "idSeance": 231827,
+    "dateHeure": "2027-04-10T17:45:00",
+    "idSalle": [
+      "HL",
+      "Henri Langlois"
+    ],
+    "dureeSeance": 150,
+    "items": [
+      {
+        "idFilm": 156067,
+        "ordre": 1,
+        "idSeance": 231827,
+        "idCopie": 32659,
+        "duree": 113,
+        "version": "VOSTF",
+        "format": "DCP",
+        "dateDebut": "2027-04-10T15:45:00.000Z"
+      }
+    ]
+  },
+  {
+    "idCategorie": 4341,
+    "typeEvenement": 13,
+    "idEvenement": 37949,
+    "idSeance": 231890,
+    "dateHeure": "2027-04-10T20:30:00",
+    "idSalle": [
+      "HL",
+      "Henri Langlois"
+    ],
+    "dureeSeance": 120,
+    "items": [
+      {
+        "idFilm": 105756,
+        "ordre": 1,
+        "idSeance": 231890,
+        "idCopie": 32660,
+        "duree": 85,
+        "version": "VOSTF",
+        "format": "DCP",
+        "dateDebut": "2027-04-10T18:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "idCategorie": 4341,
+    "typeEvenement": 13,
     "idEvenement": 37947,
     "idSeance": 229378,
     "dateHeure": "2027-04-11T14:30:00",
@@ -113,30 +185,6 @@
     "items": [
       {
         "ordre": 2
-      }
-    ]
-  },
-  {
-    "idCategorie": 4341,
-    "typeEvenement": 13,
-    "idEvenement": 37951,
-    "idSeance": 231277,
-    "dateHeure": "2027-04-11T15:00:00",
-    "idSalle": [
-      "GF",
-      "Georges Franju"
-    ],
-    "dureeSeance": 150,
-    "items": [
-      {
-        "idFilm": 94860,
-        "ordre": 1,
-        "idSeance": 231277,
-        "idCopie": 32672,
-        "duree": 119,
-        "version": "VOSTF",
-        "format": "DCP",
-        "dateDebut": "2027-04-11T13:00:00.000Z"
       }
     ]
   },
@@ -316,7 +364,7 @@
     "typeEvenement": 13,
     "idEvenement": 37933,
     "idSeance": 231807,
-    "dateHeure": "2027-04-16T18:00:00",
+    "dateHeure": "2027-04-16T17:30:00",
     "idSalle": [
       "HL",
       "Henri Langlois"
@@ -331,16 +379,17 @@
         "duree": 119,
         "version": "VOSTF",
         "format": "DCP",
-        "dateDebut": "2027-04-16T16:00:00.000Z"
+        "dateDebut": "2027-04-16T15:30:00.000Z"
       }
-    ]
+    ],
+    "mention": "Séance présentée par Stefano Darchino"
   },
   {
     "idCategorie": 4341,
     "typeEvenement": 13,
     "idEvenement": 37958,
     "idSeance": 231302,
-    "dateHeure": "2027-04-16T20:30:00",
+    "dateHeure": "2027-04-16T20:00:00",
     "idSalle": [
       "HL",
       "Henri Langlois"
@@ -355,7 +404,7 @@
         "duree": 115,
         "version": "VOSTF",
         "format": "DCP",
-        "dateDebut": "2027-04-16T18:30:00.000Z"
+        "dateDebut": "2027-04-16T18:00:00.000Z"
       }
     ]
   },
@@ -483,81 +532,9 @@
   {
     "idCategorie": 4341,
     "typeEvenement": 13,
-    "idEvenement": 37961,
-    "idSeance": 229561,
-    "dateHeure": "2027-04-19T18:30:00",
-    "idSalle": [
-      "GF",
-      "Georges Franju"
-    ],
-    "dureeSeance": 120,
-    "items": [
-      {
-        "idFilm": 156071,
-        "ordre": 1,
-        "idSeance": 229561,
-        "idCopie": 32669,
-        "duree": 95,
-        "version": "VOSTF",
-        "format": "DCP",
-        "dateDebut": "2027-04-19T16:30:00.000Z"
-      }
-    ]
-  },
-  {
-    "idCategorie": 4341,
-    "typeEvenement": 13,
-    "idEvenement": 37948,
-    "idSeance": 229562,
-    "dateHeure": "2027-04-19T20:30:00",
-    "idSalle": [
-      "GF",
-      "Georges Franju"
-    ],
-    "dureeSeance": 150,
-    "items": [
-      {
-        "idFilm": 156067,
-        "ordre": 1,
-        "idSeance": 229562,
-        "idCopie": 32659,
-        "duree": 113,
-        "version": "VOSTF",
-        "format": "DCP",
-        "dateDebut": "2027-04-19T18:30:00.000Z"
-      }
-    ]
-  },
-  {
-    "idCategorie": 4341,
-    "typeEvenement": 13,
-    "idEvenement": 37960,
-    "idSeance": 229593,
-    "dateHeure": "2027-04-21T18:30:00",
-    "idSalle": [
-      "GF",
-      "Georges Franju"
-    ],
-    "dureeSeance": 90,
-    "items": [
-      {
-        "idFilm": 156070,
-        "ordre": 1,
-        "idSeance": 229593,
-        "idCopie": 32668,
-        "duree": 60,
-        "version": "VOSTF",
-        "format": "DCP",
-        "dateDebut": "2027-04-21T16:30:00.000Z"
-      }
-    ]
-  },
-  {
-    "idCategorie": 4341,
-    "typeEvenement": 13,
     "idEvenement": 37940,
-    "idSeance": 231802,
-    "dateHeure": "2027-04-21T20:30:00",
+    "idSeance": 231829,
+    "dateHeure": "2027-04-19T18:30:00",
     "idSalle": [
       "GF",
       "Georges Franju"
@@ -567,38 +544,85 @@
       {
         "idFilm": 156064,
         "ordre": 1,
-        "idSeance": 231802,
+        "idSeance": 231829,
         "idCopie": 32653,
         "duree": 83,
         "version": "VOSTF",
         "format": "35 mm",
-        "dateDebut": "2027-04-21T18:30:00.000Z"
+        "dateDebut": "2027-04-19T16:30:00.000Z"
       }
     ]
   },
   {
     "idCategorie": 4341,
     "typeEvenement": 13,
-    "idEvenement": 37949,
-    "idSeance": 229660,
-    "dateHeure": "2027-04-23T18:30:00",
+    "idEvenement": 37960,
+    "idSeance": 231830,
+    "dateHeure": "2027-04-19T20:30:00",
     "idSalle": [
-      "HL",
-      "Henri Langlois"
+      "GF",
+      "Georges Franju"
+    ],
+    "dureeSeance": 90,
+    "items": [
+      {
+        "idFilm": 156070,
+        "ordre": 1,
+        "idSeance": 231830,
+        "idCopie": 32668,
+        "duree": 60,
+        "version": "VOSTF",
+        "format": "DCP",
+        "dateDebut": "2027-04-19T18:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "idCategorie": 4341,
+    "typeEvenement": 13,
+    "idEvenement": 37961,
+    "idSeance": 231891,
+    "dateHeure": "2027-04-21T18:30:00",
+    "idSalle": [
+      "GF",
+      "Georges Franju"
     ],
     "dureeSeance": 120,
     "items": [
       {
-        "idFilm": 105756,
+        "idFilm": 156071,
         "ordre": 1,
-        "idSeance": 229660,
-        "idCopie": 32660,
-        "duree": 85,
+        "idSeance": 231891,
+        "idCopie": 32669,
+        "duree": 95,
         "version": "VOSTF",
         "format": "DCP",
-        "dateDebut": "2027-04-23T16:30:00.000Z"
+        "dateDebut": "2027-04-21T16:30:00.000Z"
       }
+    ]
+  },
+  {
+    "idCategorie": 4341,
+    "typeEvenement": 13,
+    "idEvenement": 37953,
+    "idSeance": 231874,
+    "dateHeure": "2027-04-23T18:00:00",
+    "idSalle": [
+      "HL",
+      "Henri Langlois"
     ],
-    "mention": "Séance présentée par Juliette Armantier"
+    "dureeSeance": 105,
+    "items": [
+      {
+        "idFilm": 85503,
+        "ordre": 1,
+        "idSeance": 231874,
+        "idCopie": 26177,
+        "duree": 68,
+        "version": "VOSTF",
+        "format": "35 mm",
+        "dateDebut": "2027-04-23T16:00:00.000Z"
+      }
+    ]
   }
 ]

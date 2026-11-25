@@ -130,6 +130,7 @@
       "Henri Langlois"
     ],
     "dureeSeance": 120,
+    "typeAssoc": 118,
     "items": [
       {
         "idFilm": 45243,
@@ -147,15 +148,18 @@
     "idCategorie": 4362,
     "typeEvenement": 14,
     "idEvenement": 38173,
-    "idSeance": 230801,
-    "dateHeure": "2027-03-27T16:30:00",
+    "idSeance": 231255,
+    "dateHeure": "2027-03-27T14:30:00",
     "idSalle": [
       "HL",
       "Henri Langlois"
     ],
     "dureeSeance": 60,
+    "typeAssoc": 118,
     "items": [
-      {}
+      {
+        "ordre": 2
+      }
     ]
   },
   {
@@ -233,33 +237,9 @@
   {
     "idCategorie": 4325,
     "typeEvenement": 13,
-    "idEvenement": 37628,
-    "idSeance": 231271,
-    "dateHeure": "2027-04-01T18:00:00",
-    "idSalle": [
-      "HL",
-      "Henri Langlois"
-    ],
-    "dureeSeance": 135,
-    "items": [
-      {
-        "idFilm": 40269,
-        "ordre": 1,
-        "idSeance": 231271,
-        "idCopie": 21523,
-        "duree": 108,
-        "version": "VOSTF",
-        "format": "35 mm",
-        "dateDebut": "2027-04-01T16:00:00.000Z"
-      }
-    ]
-  },
-  {
-    "idCategorie": 4325,
-    "typeEvenement": 13,
     "idEvenement": 37627,
     "idSeance": 231272,
-    "dateHeure": "2027-04-01T20:30:00",
+    "dateHeure": "2027-04-01T18:00:00",
     "idSalle": [
       "HL",
       "Henri Langlois"
@@ -273,6 +253,30 @@
         "idCopie": 1363,
         "duree": 123,
         "version": "VO",
+        "format": "35 mm",
+        "dateDebut": "2027-04-01T16:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "idCategorie": 4325,
+    "typeEvenement": 13,
+    "idEvenement": 37628,
+    "idSeance": 231271,
+    "dateHeure": "2027-04-01T20:30:00",
+    "idSalle": [
+      "HL",
+      "Henri Langlois"
+    ],
+    "dureeSeance": 135,
+    "items": [
+      {
+        "idFilm": 40269,
+        "ordre": 1,
+        "idSeance": 231271,
+        "idCopie": 21523,
+        "duree": 108,
+        "version": "VOSTF",
         "format": "35 mm",
         "dateDebut": "2027-04-01T18:30:00.000Z"
       }
@@ -442,7 +446,7 @@
         "idCopie": 32833,
         "duree": 118,
         "version": "",
-        "format": "",
+        "format": "35 mm",
         "dateDebut": "2027-04-07T19:00:00.000Z"
       }
     ]
@@ -644,7 +648,7 @@
     "typeEvenement": 13,
     "idEvenement": 37640,
     "idSeance": 229384,
-    "dateHeure": "2027-04-11T17:30:00",
+    "dateHeure": "2027-04-11T17:45:00",
     "idSalle": [
       "GF",
       "Georges Franju"
@@ -659,7 +663,7 @@
         "duree": 84,
         "version": "",
         "format": "DCP",
-        "dateDebut": "2027-04-11T15:30:00.000Z"
+        "dateDebut": "2027-04-11T15:45:00.000Z"
       }
     ]
   },
@@ -668,7 +672,7 @@
     "typeEvenement": 13,
     "idEvenement": 37641,
     "idSeance": 229385,
-    "dateHeure": "2027-04-11T19:30:00",
+    "dateHeure": "2027-04-11T20:00:00",
     "idSalle": [
       "GF",
       "Georges Franju"
@@ -683,7 +687,7 @@
         "duree": 106,
         "version": "VOSTF",
         "format": "DCP",
-        "dateDebut": "2027-04-11T17:30:00.000Z"
+        "dateDebut": "2027-04-11T18:00:00.000Z"
       }
     ]
   }

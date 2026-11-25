@@ -3,40 +3,58 @@
     "2027-03-18T20:00:00",
     "2027-03-29T20:00:00"
   ],
-  "textePresentation": "",
+  "textePresentation": "> On ne célèbre jamais assez Jacques Demy, dont la « gaieté triste » accompagnera l'entrée dans le printemps. Joyeux et mélancolique, enchanteur et désenchanté, le cinéma du rêveur nantais traverse les âges, et continue de charmer des générations de spectateurs – et de cinéastes qui se réclament de sa vivacité et son incroyable invention plastique. Une intégrale, qui permettra de revoir ses classiques intemporels (_Les Parapluies de Cherbourg_, _Les Demoiselles de Rochefort_, _Peau-d'Âne_) mais aussi les merveilles secrètes lovées dans les replis de sa filmographie (_La Baie des anges_, _Le Joueur de flûte_ ou encore l'extraordinaire et trop peu vu _Model Shop_).",
   "sousCycles": [
     {
       "tri": 2,
       "titreSousCycle": "Les films",
       "items": [
         {
-          "idFilm": 48036,
-          "content": [
+          "groupe": [
             {
               "idFilm": 48036,
-              "ordre": 1,
-              "titre": "Baie des Anges",
-              "art": "La",
-              "realisateurs": "Jacques Demy",
-              "pays": "France",
-              "annee": 1963,
-              "duree": 89,
-              "version": "",
-              "format": "DCP",
-              "restauration": true,
-              "generique": [
-                "Jeanne Moreau",
-                "Claude Mann",
-                "Henri Nassiet",
-                "Paul Guers"
+              "content": [
+                {
+                  "idFilm": 48036,
+                  "ordre": 1,
+                  "titre": "Baie des Anges",
+                  "art": "La",
+                  "realisateurs": "Jacques Demy",
+                  "pays": "France",
+                  "annee": 1963,
+                  "duree": 89,
+                  "version": "",
+                  "format": "DCP",
+                  "restauration": true,
+                  "generique": [
+                    "Jeanne Moreau",
+                    "Claude Mann",
+                    "Henri Nassiet",
+                    "Paul Guers"
+                  ]
+                }
               ]
-            }
-          ],
-          "seances": [
+            },
             {
-              "idSeance": 228876,
-              "dateHeure": "2027-03-21T14:30:00",
-              "idSalle": "HL"
+              "idEvenement": 38338,
+              "content": [
+                {
+                  "idConf": 38338,
+                  "ordre": 2,
+                  "titre": "Dialogue avec Matthieu Orléan",
+                  "typeConference": "Dialogue",
+                  "mentionAnimation": "Animé par",
+                  "miniTexte": "_La Baie des Anges_ concentre son récit sur les vicissitudes d'un couple qui a érigé le jeu et le hasard en principe de vie. Plus près des corps que jamais, Demy met en scène le règne de la passion et de l'obsession. Il privilégie le son direct, le souffle des amants et la musique de la roulette. Tentant d'échapper au monde (et à leur famille), ils passent de lieux de repli en lieux clos, des casinos de Monaco, parangon de la solennité et du luxe, aux chambrettes de Nice, ornées de miroirs, reflétant tour à tour la fulgurance et le vide que génère le désir. — M. Orléan"
+                }
+              ],
+              "seances": [
+                {
+                  "idSeance": 228876,
+                  "typeAssoc": 118,
+                  "dateHeure": "2027-03-21T14:30:00",
+                  "idSalle": "HL"
+                }
+              ]
             }
           ]
         },
@@ -123,10 +141,11 @@
               "version": "VOSTF",
               "format": "35 mm",
               "ageMinimal": 12,
+              "adaptation": "D'après le manga _La Rose de Versailles_ de Riyoko Ikeda.",
               "generique": [
                 "Catriona MacColl",
                 "Barry Stokes",
-                "Christina Böhm",
+                "Christine Böhm",
                 "Jonas Bergström"
               ]
             }
@@ -212,6 +231,7 @@
               "duree": 90,
               "version": "",
               "format": "Vidéo",
+              "adaptation": "D'après le roman _La Naissance du jour_ de Colette.",
               "generique": [
                 "Danièle Delorme",
                 "Dominique Sanda",
@@ -253,11 +273,6 @@
           ],
           "seances": [
             {
-              "idSeance": 228875,
-              "dateHeure": "2027-03-21T18:00:00",
-              "idSalle": "HL"
-            },
-            {
               "idSeance": 228988,
               "dateHeure": "2027-03-26T18:00:00",
               "idSalle": "HL"
@@ -288,6 +303,11 @@
             }
           ],
           "seances": [
+            {
+              "idSeance": 231871,
+              "dateHeure": "2027-03-21T18:00:00",
+              "idSalle": "HL"
+            },
             {
               "idSeance": 231295,
               "dateHeure": "2027-03-24T15:00:00",
@@ -358,5 +378,13 @@
       ]
     }
   ],
-  "syntheseAction": {}
+  "syntheseAction": {
+    "Séance avec dialogue": [
+      {
+        "titreFilms": "La Baie des Anges",
+        "mention": "avec Matthieu Orléan",
+        "dateHeure": "2027-03-21T14:30:00"
+      }
+    ]
+  }
 }
