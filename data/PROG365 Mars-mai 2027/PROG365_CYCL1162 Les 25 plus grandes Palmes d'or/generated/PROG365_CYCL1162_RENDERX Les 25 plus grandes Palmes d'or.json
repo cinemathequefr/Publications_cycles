@@ -312,9 +312,9 @@
               "realisateurs": "Jane Campion",
               "pays": "Australie-France",
               "annee": 1993,
-              "duree": 120,
-              "version": "",
-              "format": "",
+              "duree": 121,
+              "version": "VOSTF",
+              "format": "DCP",
               "generique": [
                 "Holly Hunter",
                 "Harvey Keitel",
@@ -508,10 +508,9 @@
           ],
           "seances": [
             {
-              "idSeance": 229793,
-              "dateHeure": "2027-04-28T20:00:00",
-              "idSalle": "HL",
-              "mention": "Ouverture de la rétrospective"
+              "idSeance": 231933,
+              "dateHeure": "2027-05-07T21:00:00",
+              "idSalle": "HL"
             }
           ]
         },
@@ -537,8 +536,8 @@
           ],
           "seances": [
             {
-              "idSeance": 229997,
-              "dateHeure": "2027-05-07T21:00:00",
+              "idSeance": 230095,
+              "dateHeure": "2027-05-12T19:00:00",
               "idSalle": "HL"
             }
           ]
@@ -569,6 +568,37 @@
               "idSeance": 229897,
               "dateHeure": "2027-05-03T18:00:00",
               "idSalle": "GF"
+            }
+          ]
+        },
+        {
+          "idFilm": 30881,
+          "content": [
+            {
+              "idFilm": 30881,
+              "ordre": 1,
+              "titre": "Que le spectacle commence",
+              "titreVo": "All That Jazz",
+              "realisateurs": "Bob Fosse",
+              "pays": "États-Unis",
+              "annee": 1979,
+              "duree": 125,
+              "version": "VOSTF",
+              "format": "DCP",
+              "generique": [
+                "Roy Scheider",
+                "Jessica Lange",
+                "Ann Reinking",
+                "Leland Palmer"
+              ]
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231932,
+              "dateHeure": "2027-04-28T20:00:00",
+              "idSalle": "HL",
+              "mention": "Séance suivie d'une discussion avec Thierry Frémaux et Frédéric Bonnaud"
             }
           ]
         },
@@ -724,5 +754,13 @@
       ]
     }
   ],
-  "syntheseAction": {}
+  "syntheseAction": {
+    "Séance avec discussion": [
+      {
+        "titreFilms": "Que le spectacle commence",
+        "mention": "avec Thierry Frémaux et Frédéric Bonnaud",
+        "dateHeure": "2027-04-28T20:00:00"
+      }
+    ]
+  }
 }
