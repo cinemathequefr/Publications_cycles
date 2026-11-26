@@ -27,6 +27,31 @@
   {
     "idCategorie": 4348,
     "typeEvenement": 13,
+    "idEvenement": 38218,
+    "idSeance": 230911,
+    "dateHeure": "2027-03-04T18:00:00",
+    "idSalle": [
+      "GF",
+      "Georges Franju"
+    ],
+    "dureeSeance": 120,
+    "items": [
+      {
+        "idFilm": 30347,
+        "ordre": 1,
+        "idSeance": 230911,
+        "idCopie": 32874,
+        "duree": 92,
+        "version": "VOSTF",
+        "format": "DCP",
+        "dateDebut": "2027-03-04T17:00:00.000Z",
+        "restauration": true
+      }
+    ]
+  },
+  {
+    "idCategorie": 4348,
+    "typeEvenement": 13,
     "idEvenement": 38075,
     "idSeance": 230947,
     "dateHeure": "2027-03-04T18:00:00",
@@ -53,7 +78,7 @@
     "typeEvenement": 13,
     "idEvenement": 38076,
     "idSeance": 230949,
-    "dateHeure": "2027-03-04T18:30:00",
+    "dateHeure": "2027-03-04T20:00:00",
     "idSalle": [
       "GF",
       "Georges Franju"
@@ -68,8 +93,42 @@
         "duree": 105,
         "version": "",
         "format": "",
-        "dateDebut": "2027-03-04T17:30:00.000Z",
+        "dateDebut": "2027-03-04T19:00:00.000Z",
         "restauration": true
+      }
+    ]
+  },
+  {
+    "idCategorie": 4348,
+    "typeEvenement": 13,
+    "idEvenement": 38466,
+    "idSeance": 231924,
+    "dateHeure": "2027-03-05T18:00:00",
+    "idSalle": [
+      "LE",
+      "Lotte Eisner"
+    ],
+    "dureeSeance": 150,
+    "items": [
+      {
+        "idFilm": 156171,
+        "ordre": 1,
+        "idSeance": 231924,
+        "idCopie": 33006,
+        "duree": 8,
+        "version": "",
+        "format": "DCP",
+        "dateDebut": "2027-03-05T17:00:00.000Z"
+      },
+      {
+        "idFilm": 39668,
+        "ordre": 2,
+        "idSeance": 231924,
+        "idCopie": 14638,
+        "duree": 105,
+        "version": "VOSTF",
+        "format": "35 mm",
+        "dateDebut": "2027-03-05T17:00:00.000Z"
       }
     ]
   },
@@ -101,31 +160,6 @@
   {
     "idCategorie": 4348,
     "typeEvenement": 13,
-    "idEvenement": 38207,
-    "idSeance": 230986,
-    "dateHeure": "2027-03-06T20:30:00",
-    "idSalle": [
-      "HL",
-      "Henri Langlois"
-    ],
-    "dureeSeance": 165,
-    "items": [
-      {
-        "idFilm": 54099,
-        "ordre": 1,
-        "idSeance": 230986,
-        "idCopie": 32861,
-        "duree": 140,
-        "version": "VOSTF",
-        "format": "DCP",
-        "dateDebut": "2027-03-06T19:30:00.000Z",
-        "restauration": true
-      }
-    ]
-  },
-  {
-    "idCategorie": 4348,
-    "typeEvenement": 13,
     "idEvenement": 38078,
     "idSeance": 230908,
     "dateHeure": "2027-03-07T14:00:00",
@@ -144,6 +178,31 @@
         "version": "VF",
         "format": "DCP",
         "dateDebut": "2027-03-07T13:00:00.000Z",
+        "restauration": true
+      }
+    ]
+  },
+  {
+    "idCategorie": 4348,
+    "typeEvenement": 13,
+    "idEvenement": 38207,
+    "idSeance": 230986,
+    "dateHeure": "2027-03-07T14:30:00",
+    "idSalle": [
+      "HL",
+      "Henri Langlois"
+    ],
+    "dureeSeance": 165,
+    "items": [
+      {
+        "idFilm": 54099,
+        "ordre": 1,
+        "idSeance": 230986,
+        "idCopie": 32861,
+        "duree": 140,
+        "version": "VOSTF",
+        "format": "DCP",
+        "dateDebut": "2027-03-07T13:30:00.000Z",
         "restauration": true
       }
     ]

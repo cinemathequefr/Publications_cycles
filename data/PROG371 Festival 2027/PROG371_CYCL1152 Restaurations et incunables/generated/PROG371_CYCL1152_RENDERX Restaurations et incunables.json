@@ -1,7 +1,7 @@
 {
   "datesCycle": [
     "2027-03-03T14:30:00",
-    "2027-03-07T14:00:00"
+    "2027-03-07T14:30:00"
   ],
   "textePresentation": "",
   "sousCycles": [
@@ -9,6 +9,45 @@
       "tri": 2,
       "titreSousCycle": "Les films",
       "items": [
+        {
+          "idEvenement": 38466,
+          "content": [
+            {
+              "idFilm": 156171,
+              "ordre": 1,
+              "titre": "1001 films",
+              "realisateurs": "André Delvaux",
+              "pays": "Belgique",
+              "annee": 1989,
+              "duree": 8,
+              "version": "",
+              "format": "DCP"
+            },
+            {
+              "idFilm": 39668,
+              "ordre": 2,
+              "titre": "Benvenuta",
+              "realisateurs": "André Delvaux",
+              "pays": "Belgique",
+              "annee": 1983,
+              "duree": 105,
+              "version": "VOSTF",
+              "format": "35 mm",
+              "generique": [
+                "Fanny Ardant",
+                "Vittorio Gassman",
+                "Françoise Fabian"
+              ]
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231924,
+              "dateHeure": "2027-03-05T18:00:00",
+              "idSalle": "LE"
+            }
+          ]
+        },
         {
           "idFilm": 54099,
           "content": [
@@ -35,7 +74,7 @@
           "seances": [
             {
               "idSeance": 230986,
-              "dateHeure": "2027-03-06T20:30:00",
+              "dateHeure": "2027-03-07T14:30:00",
               "idSalle": "HL"
             }
           ]
@@ -120,7 +159,7 @@
           "seances": [
             {
               "idSeance": 230949,
-              "dateHeure": "2027-03-04T18:30:00",
+              "dateHeure": "2027-03-04T20:00:00",
               "idSalle": "GF"
             }
           ]
@@ -150,6 +189,32 @@
             {
               "idSeance": 230908,
               "dateHeure": "2027-03-07T14:00:00",
+              "idSalle": "GF"
+            }
+          ]
+        },
+        {
+          "idFilm": 30347,
+          "content": [
+            {
+              "idFilm": 30347,
+              "ordre": 1,
+              "titre": "Harold et Maude",
+              "titreVo": "Harold and Maude",
+              "realisateurs": "Hal Ashby",
+              "pays": "États-Unis",
+              "annee": 1971,
+              "duree": 92,
+              "version": "VOSTF",
+              "format": "DCP",
+              "restauration": true,
+              "adaptation": "D'après le roman _Harold and Maud_ de Colin Higgins."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 230911,
+              "dateHeure": "2027-03-04T18:00:00",
               "idSalle": "GF"
             }
           ]

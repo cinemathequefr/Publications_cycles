@@ -1,0 +1,71 @@
+{
+  "datesCycle": [
+    "2027-03-07T16:00:00",
+    "2027-03-07T18:30:00"
+  ],
+  "textePresentation": "",
+  "sousCycles": [
+    {
+      "tri": 2,
+      "titreSousCycle": "Les films",
+      "items": [
+        {
+          "idFilm": 33697,
+          "content": [
+            {
+              "idFilm": 33697,
+              "ordre": 1,
+              "titre": "Porte s'ouvre",
+              "art": "La",
+              "titreVo": "No Way Out",
+              "realisateurs": "Joseph L. Mankiewicz",
+              "pays": "États-Unis",
+              "annee": 1949,
+              "duree": 106,
+              "version": "VOSTF",
+              "format": "DCP",
+              "generique": [
+                "Richard Widmark",
+                "Sidney Poitier",
+                "Linda Darnell"
+              ]
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231002,
+              "dateHeure": "2027-03-07T16:00:00",
+              "idSalle": "LE"
+            }
+          ]
+        },
+        {
+          "idFilm": 46324,
+          "content": [
+            {
+              "idFilm": 46324,
+              "ordre": 1,
+              "titre": "Un raisin au soleil",
+              "titreVo": "A Raisin in the Sun",
+              "realisateurs": "Daniel Petrie",
+              "pays": "États-Unis",
+              "annee": 1961,
+              "duree": 127,
+              "version": "VOSTF",
+              "format": "DCP",
+              "restauration": true
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231003,
+              "dateHeure": "2027-03-07T18:30:00",
+              "idSalle": "LE"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "syntheseAction": {}
+}
