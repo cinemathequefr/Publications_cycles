@@ -1,7 +1,7 @@
 {
   "datesCycle": [
     "2027-03-18T20:00:00",
-    "2027-03-29T20:00:00"
+    "2027-04-02T16:30:00"
   ],
   "textePresentation": "> On ne célèbre jamais assez Jacques Demy, dont la « gaieté triste » accompagnera l'entrée dans le printemps. Joyeux et mélancolique, enchanteur et désenchanté, le cinéma du rêveur nantais traverse les âges, et continue de charmer des générations de spectateurs – et de cinéastes qui se réclament de sa vivacité et son incroyable invention plastique. Une intégrale, qui permettra de revoir ses classiques intemporels (_Les Parapluies de Cherbourg_, _Les Demoiselles de Rochefort_, _Peau-d'Âne_) mais aussi les merveilles secrètes lovées dans les replis de sa filmographie (_La Baie des anges_, _Le Joueur de flûte_ ou encore l'extraordinaire et trop peu vu _Model Shop_).",
   "sousCycles": [
@@ -53,7 +53,14 @@
                   "idSeance": 228876,
                   "typeAssoc": 118,
                   "dateHeure": "2027-03-21T14:30:00",
-                  "idSalle": "HL"
+                  "idSalle": "HL",
+                  "mentionAssoc": "Film + dialogue"
+                },
+                {
+                  "idSeance": 231971,
+                  "dateHeure": "2027-04-02T16:30:00",
+                  "idSalle": "GF",
+                  "mentionAssoc": "Film seul"
                 }
               ]
             }
@@ -132,6 +139,41 @@
           ]
         },
         {
+          "idFilm": 42145,
+          "content": [
+            {
+              "idFilm": 42145,
+              "ordre": 1,
+              "titre": "Joueur de flûte",
+              "art": "Le",
+              "titreVo": "Pied Piper",
+              "artVo": "The",
+              "realisateurs": "Jacques Demy",
+              "pays": "Grande-Bretagne",
+              "annee": 1972,
+              "duree": 90,
+              "version": "VOSTF",
+              "format": "DCP",
+              "restauration": true,
+              "ageMinimal": 10,
+              "generique": [
+                "Donovan",
+                "Donald Pleasence",
+                "Michael Hordern",
+                "Diana Dors"
+              ],
+              "miniTexte": "Dans une cité médiévale ravagée par la peste, un joueur de flûte promet de débarrasser la ville de ses rats. Un conte sombre et cruel, inspiré de la célèbre légende allemande, qui dessine le portrait d'une société gangrenée par ses propres travers."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231961,
+              "dateHeure": "2027-03-27T17:30:00",
+              "idSalle": "GF"
+            }
+          ]
+        },
+        {
           "idFilm": 38344,
           "content": [
             {
@@ -190,6 +232,11 @@
               "idSeance": 228874,
               "dateHeure": "2027-03-21T20:00:00",
               "idSalle": "HL"
+            },
+            {
+              "idSeance": 231969,
+              "dateHeure": "2027-03-26T16:30:00",
+              "idSalle": "GF"
             }
           ]
         },
@@ -222,6 +269,11 @@
               "dateHeure": "2027-03-18T20:00:00",
               "idSalle": "HL",
               "mention": "Ouverture de la rétrospective"
+            },
+            {
+              "idSeance": 231970,
+              "dateHeure": "2027-04-01T16:30:00",
+              "idSalle": "GF"
             }
           ]
         },
@@ -286,6 +338,37 @@
               "idSeance": 228988,
               "dateHeure": "2027-03-26T18:00:00",
               "idSalle": "HL"
+            }
+          ]
+        },
+        {
+          "idFilm": 40301,
+          "content": [
+            {
+              "idFilm": 40301,
+              "ordre": 1,
+              "titre": "Parking",
+              "realisateurs": "Jacques Demy",
+              "pays": "France",
+              "annee": 1985,
+              "duree": 95,
+              "version": "",
+              "format": "DCP",
+              "generique": [
+                "Francis Huster",
+                "Keïko Ito",
+                "Laurent Malet",
+                "Marie-France Pisier",
+                "Jean Marais"
+              ],
+              "miniTexte": "Orphée est devenu une rock star adulée, Eurydice une jeune femme prisonnière des Enfers. Transposant le mythe antique dans le Paris des années 80, Jacques Demy imagine une fantaisie musicale où se croisent dieux grecs, parkings souterrains et passions tragiques. Avec Francis Huster dans le rôle du poète-chanteur, une relecture pop et insolite entre kitsch assumé et romantisme désespéré."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231962,
+              "dateHeure": "2027-03-27T19:30:00",
+              "idSalle": "GF"
             }
           ]
         },
@@ -382,8 +465,105 @@
           ],
           "seances": [
             {
+              "idSeance": 231968,
+              "dateHeure": "2027-03-25T16:30:00",
+              "idSalle": "GF"
+            },
+            {
               "idSeance": 229058,
               "dateHeure": "2027-03-29T18:00:00",
+              "idSalle": "GF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tri": 2,
+      "titreSousCycle": "Courts métrages",
+      "items": [
+        {
+          "idEvenement": 38193,
+          "content": [
+            {
+              "idFilm": 112184,
+              "ordre": 1,
+              "titre": "Horizons morts",
+              "art": "Les",
+              "realisateurs": "Jacques Demy",
+              "pays": "France",
+              "annee": 1951,
+              "duree": 8,
+              "version": "",
+              "format": "DCP",
+              "generique": [
+                "Jacques Demy"
+              ],
+              "miniTexte": "Le cœur brisé par une rupture, un jeune homme erre dans sa chambre de bonne. Jacques Demy, vingt ans, réalise et interprète ce court métrage en noir et blanc, son film de fin d'études à l'école de Vaugirard."
+            },
+            {
+              "idFilm": 69139,
+              "ordre": 2,
+              "titre": "Sabotier du Val de Loire",
+              "art": "Le",
+              "realisateurs": "Jacques Demy",
+              "pays": "France",
+              "annee": 1955,
+              "duree": 26,
+              "version": "",
+              "format": "DCP",
+              "generique": [
+                "Yves Demy",
+                "Georges Rouquier"
+              ],
+              "miniTexte": "Dans un village des bords de Loire, un vieux sabotier perpétue son métier artisanal auprès de son épouse. Jacques Demy filme avec pudeur les gestes du quotidien et la tendresse de ce couple qui l'avait accueilli lors des bombardements de Nantes durant la Seconde Guerre mondiale. Un documentaire intime, où le souvenir personnel se mêle à l'observation d'un monde en voie de disparition."
+            },
+            {
+              "idFilm": 52042,
+              "ordre": 3,
+              "titre": "Bel Indifférent",
+              "art": "Le",
+              "realisateurs": "Jacques Demy",
+              "pays": "France",
+              "annee": 1957,
+              "duree": 29,
+              "version": "",
+              "format": "DCP",
+              "restauration": true,
+              "adaptation": "D'après la pièce _Le Bel Indifférent_ de Jean Cocteau.",
+              "generique": [
+                "Jeanne Allard",
+                "Angelo Bellini",
+                "Jacques Demy"
+              ],
+              "miniTexte": "Dans une chambre d'hôtel, une femme déverse sa colère et son désespoir face à un amant silencieux. D'après Cocteau, Jacques Demy transforme ce monologue déchirant en huis clos étouffant, qui oppose la vivacité des couleurs à la solitude de son héroïne, prisonnière de la dépendance amoureuse."
+            },
+            {
+              "idFilm": 48035,
+              "ordre": 4,
+              "titre": "Ars",
+              "realisateurs": "Jacques Demy",
+              "pays": "France",
+              "annee": 1959,
+              "duree": 18,
+              "version": "",
+              "format": "DCP",
+              "generique": [
+                "Bernard Toublanc-Michel",
+                "Jacques Demy"
+              ],
+              "miniTexte": "Une évocation de la vie de Jean-Marie Vianney, dit le curé d'Ars, figure mystique du XIX<sup>e</sup> siècle canonisée en 1925. Jacques Demy signe un court métrage austère et dépouillé, habité par la ferveur religieuse, loin de l'exubérance de ses futures comédies musicales."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 228888,
+              "dateHeure": "2027-03-22T17:00:00",
+              "idSalle": "GF"
+            },
+            {
+              "idSeance": 229056,
+              "dateHeure": "2027-03-29T16:00:00",
               "idSalle": "GF"
             }
           ]
