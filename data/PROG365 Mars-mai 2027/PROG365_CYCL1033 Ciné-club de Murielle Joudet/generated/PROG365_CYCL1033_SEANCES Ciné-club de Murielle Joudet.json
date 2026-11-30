@@ -1,5 +1,30 @@
 [
   {
+    "idCategorie": 3897,
+    "typeEvenement": 13,
+    "idEvenement": 38121,
+    "idSeance": 228821,
+    "dateHeure": "2027-03-19T19:00:00",
+    "idSalle": [
+      "HL",
+      "Henri Langlois"
+    ],
+    "dureeSeance": 150,
+    "items": [
+      {
+        "idFilm": 48037,
+        "ordre": 1,
+        "idSeance": 228821,
+        "idCopie": 780,
+        "duree": 120,
+        "version": "",
+        "format": "DCP",
+        "dateDebut": "2027-03-19T18:00:00.000Z",
+        "restauration": true
+      }
+    ]
+  },
+  {
     "idCategorie": 3898,
     "typeEvenement": 14,
     "idEvenement": 38343,
@@ -15,11 +40,61 @@
     ]
   },
   {
+    "idCategorie": 3897,
+    "typeEvenement": 13,
+    "idEvenement": 38121,
+    "idSeance": 231294,
+    "dateHeure": "2027-03-28T15:00:00",
+    "idSalle": [
+      "GF",
+      "Georges Franju"
+    ],
+    "dureeSeance": 150,
+    "items": [
+      {
+        "idFilm": 48037,
+        "ordre": 1,
+        "idSeance": 231294,
+        "idCopie": 780,
+        "duree": 120,
+        "version": "",
+        "format": "DCP",
+        "dateDebut": "2027-03-28T13:00:00.000Z",
+        "restauration": true
+      }
+    ]
+  },
+  {
+    "idCategorie": 3897,
+    "typeEvenement": 13,
+    "idEvenement": 37784,
+    "idSeance": 229423,
+    "dateHeure": "2027-04-14T19:00:00",
+    "idSalle": [
+      "HL",
+      "Henri Langlois"
+    ],
+    "dureeSeance": 120,
+    "typeAssoc": 118,
+    "items": [
+      {
+        "idFilm": 156022,
+        "ordre": 1,
+        "idSeance": 229423,
+        "idCopie": 32590,
+        "duree": 87,
+        "version": "VOSTF",
+        "format": "DCP",
+        "dateDebut": "2027-04-14T17:00:00.000Z"
+      }
+    ]
+  },
+  {
     "idCategorie": 3898,
     "typeEvenement": 14,
     "idEvenement": 38344,
-    "idSeance": 230859,
-    "dateHeure": "2027-04-14T21:00:00",
+    "idSeance": 229423,
+    "dateHeure": "2027-04-14T19:00:00",
     "idSalle": [
       "HL",
       "Henri Langlois"
@@ -28,7 +103,31 @@
     "typeAssoc": 118,
     "items": [
       {
-        "ordre": 1
+        "ordre": 2
+      }
+    ]
+  },
+  {
+    "idCategorie": 3897,
+    "typeEvenement": 13,
+    "idEvenement": 38268,
+    "idSeance": 230095,
+    "dateHeure": "2027-05-12T19:00:00",
+    "idSalle": [
+      "HL",
+      "Henri Langlois"
+    ],
+    "dureeSeance": 180,
+    "items": [
+      {
+        "idFilm": 37150,
+        "ordre": 1,
+        "idSeance": 230095,
+        "idCopie": 32944,
+        "duree": 154,
+        "version": "",
+        "format": "",
+        "dateDebut": "2027-05-12T17:00:00.000Z"
       }
     ]
   },
