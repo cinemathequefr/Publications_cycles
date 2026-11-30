@@ -35,7 +35,21 @@
               "idSeance": 230296,
               "dateHeure": "2027-05-20T20:00:00",
               "idSalle": "HL",
-              "mention": "Ouverture de la rétrospective"
+              "mention": "Ouverture de la rétrospective. Séance présentée par Patrick Bokanowski"
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "titre": "Conservatoire : Patrick et Michèle Bokanowski"
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231027,
+              "dateHeure": "2027-05-21T17:00:00",
+              "idSalle": "GF"
             }
           ]
         },
@@ -144,7 +158,8 @@
             {
               "idSeance": 230390,
               "dateHeure": "2027-05-23T18:00:00",
-              "idSalle": "JE"
+              "idSalle": "JE",
+              "mention": "Séance suivie d'une discussion avec Patrick Bokanowski"
             }
           ]
         },
@@ -245,7 +260,8 @@
             {
               "idSeance": 231939,
               "dateHeure": "2027-05-22T17:30:00",
-              "idSalle": "JE"
+              "idSalle": "JE",
+              "mention": "Séance présentée par Patrick Bokanowski"
             }
           ]
         },
@@ -291,12 +307,44 @@
             {
               "idSeance": 230376,
               "dateHeure": "2027-05-22T15:30:00",
-              "idSalle": "JE"
+              "idSalle": "JE",
+              "mention": "Séance suivie d'une discussion avec Patrick Bokanowski"
             }
           ]
         }
       ]
     }
   ],
-  "syntheseAction": {}
+  "syntheseAction": {
+    "Séance avec dialogue": [
+      {
+        "mention": "Conservatoire : Patrick et Michèle Bokanowski",
+        "dateHeure": "2027-05-21T17:00:00"
+      }
+    ],
+    "Séances avec discussion": [
+      {
+        "titreFilms": "Une visite au musée / Gribouillisnowski / La Part du hasard",
+        "mention": "avec Patrick Bokanowski",
+        "dateHeure": "2027-05-22T15:30:00"
+      },
+      {
+        "titreFilms": "Déjeuner du matin / La Plage / Flammes / L'Indomptable / Réminiscence / Hum Drum / Une fable / Au-delà",
+        "mention": "avec Patrick Bokanowski",
+        "dateHeure": "2027-05-23T18:00:00"
+      }
+    ],
+    "Séances présentées": [
+      {
+        "titreFilms": "L'Ange",
+        "mention": "par Patrick Bokanowski",
+        "dateHeure": "2027-05-20T20:00:00"
+      },
+      {
+        "titreFilms": "La Femme qui se poudre / L'Envol / Au bord du lac / Le Canard à l'orange / Éclats d'Orphée / Battements solaires",
+        "mention": "par Patrick Bokanowski",
+        "dateHeure": "2027-05-22T17:30:00"
+      }
+    ]
+  }
 }
