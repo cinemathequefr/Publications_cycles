@@ -26,7 +26,8 @@
                 "Hassie Harrison",
                 "Jai Courtney",
                 "Josh Heuston"
-              ]
+              ],
+              "miniTexte": "Surfeuse solitaire sur la côte australienne, Zephyr est kidnappée par un tueur en série qui filme ses victimes avant de les livrer aux requins. À partir de ce dispositif à la fois simple et pervers, Sean Byrne resserre progressivement l'étau autour de son héroïne et transforme la survie en lutte aussi physique que psychologique. Face à Jai Courtney, inquiétant de bonhomie, Hassie Harrison impose une aura de guerrière farouche qui ne compte pas se laisser dévorer sans combattre."
             }
           ],
           "seances": [
@@ -89,7 +90,8 @@
                 "Roy Scheider",
                 "Robert Shaw"
               ],
-              "miniTexte": "« _You're gonna need a bigger boat..._ » Été 1975, _Les Dents de la mer_ sort sur les écrans et sème la panique sur les plages. Trois hommes s'unissent pour chasser un grand requin blanc dans une petite station balnéaire. _Jump scare_, effets spéciaux spectaculaires, BO entêtante signée John Williams, Roy Scheider obsessionnel et charismatique : l'un des premiers blockbusters, qui propulsera le jeune Spielberg au sommet de Hollywood."
+              "isFocus": true,
+              "miniTexte": "« _You're gonna need a bigger boat..._ » Été 1975, _Les Dents de la mer_ sort sur les écrans et sème la panique sur les plages. Trois hommes s'unissent pour chasser un grand requin blanc dans une petite station balnéaire. Passé maître dans l'art de suggérer la menace avant de la montrer, Spielberg orchestre la montée de l'angoisse. _Jump scare_, effets spéciaux spectaculaires, BO entêtante signée John Williams, Roy Scheider obsessionnel et charismatique : l'un des premiers blockbusters, qui propulsera son jeune cinéaste au sommet de Hollywood."
             }
           ],
           "seances": [
@@ -98,36 +100,9 @@
               "dateHeure": "2027-03-31T20:00:00",
               "idSalle": "HL",
               "mention": "Ouverture de la rétrospective"
-            }
-          ]
-        },
-        {
-          "idFilm": 33207,
-          "content": [
+            },
             {
-              "idFilm": 33207,
-              "ordre": 1,
-              "titre": "Harpon rouge",
-              "art": "Le",
-              "titreVo": "Tiger Shark",
-              "realisateurs": "Howard Hawks, Richard Rosson",
-              "pays": "États-Unis",
-              "annee": 1932,
-              "duree": 80,
-              "version": "VOSTF",
-              "format": "35 mm",
-              "adaptation": "D'après la nouvelle _Tuna_ de Houston Branch.",
-              "generique": [
-                "Edward G. Robinson",
-                "Richard Arlen",
-                "Zita Johann"
-              ],
-              "miniTexte": "Triangle amoureux dans le milieu de la pêche : un film au scénario classique mais efficace, qui s'ouvre avec une scène où un requin dévore un homme, puis la main d'un autre, sans censure aucune. Avec un ton qui frise par instants le documentaire, Hawks décrit la mer et sa rudesse, les ports, les pêcheurs, et s'amuse avec Edward G. Robinson, qui cabotine en improvisant une partie de ses répliques."
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 229193,
+              "idSeance": 233676,
               "dateHeure": "2027-04-03T14:30:00",
               "idSalle": "HL"
             }
@@ -158,7 +133,7 @@
           "seances": [
             {
               "idSeance": 229196,
-              "dateHeure": "2027-04-03T20:45:00",
+              "dateHeure": "2027-04-03T20:15:00",
               "idSalle": "HL"
             }
           ]
@@ -277,7 +252,7 @@
           "seances": [
             {
               "idSeance": 229195,
-              "dateHeure": "2027-04-03T19:00:00",
+              "dateHeure": "2027-04-03T18:30:00",
               "idSalle": "HL"
             }
           ]
@@ -417,37 +392,6 @@
           ]
         },
         {
-          "idFilm": 80241,
-          "content": [
-            {
-              "idFilm": 80241,
-              "ordre": 1,
-              "titre": "Shark",
-              "realisateurs": "Samuel Fuller",
-              "pays": "États-Unis",
-              "annee": 1969,
-              "duree": 92,
-              "version": "VOSTF",
-              "format": "16 mm",
-              "adaptation": "D'après le roman _His Bones are Coral_ de Victor Canning.",
-              "generique": [
-                "Burt Reynolds",
-                "Arthur Kennedy",
-                "Barry Sullivan",
-                "Silvia Pinal",
-                "Enrique Lucero"
-              ]
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 229194,
-              "dateHeure": "2027-04-03T16:30:00",
-              "idSalle": "HL"
-            }
-          ]
-        },
-        {
           "idFilm": 114234,
           "content": [
             {
@@ -505,10 +449,37 @@
           ]
         }
       ]
+    },
+    {
+      "tri": 4,
+      "titreSousCycle": "Rencontres et conférences",
+      "items": [
+        {
+          "idConf": 38170,
+          "content": [
+            {
+              "idConf": 38170,
+              "titre": "Dialogue avec Jenny He",
+              "typeConference": "Dialogue"
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 233679,
+              "dateHeure": "2027-04-03T17:00:00",
+              "idSalle": "HL"
+            }
+          ]
+        }
+      ]
     }
   ],
   "syntheseAction": {
-    "Séance avec dialogue": [
+    "Séances avec dialogue": [
+      {
+        "mention": "avec Jenny He",
+        "dateHeure": "2027-04-03T17:00:00"
+      },
       {
         "titreFilms": "Rencontres du troisième type",
         "mention": "avec Matthieu Orléan",

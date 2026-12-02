@@ -327,7 +327,37 @@
           ]
         }
       ]
+    },
+    {
+      "tri": 4,
+      "titreSousCycle": "Rencontres et conférences",
+      "items": [
+        {
+          "idConf": 37927,
+          "content": [
+            {
+              "idConf": 37927,
+              "titre": "Dialogue Bela Tarr",
+              "typeConference": "Dialogue"
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 230861,
+              "dateHeure": "2027-03-20T14:30:00",
+              "idSalle": "HL"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "syntheseAction": {}
+  "syntheseAction": {
+    "Séance avec dialogue": [
+      {
+        "mention": "Bela Tarr",
+        "dateHeure": "2027-03-20T14:30:00"
+      }
+    ]
+  }
 }

@@ -294,72 +294,49 @@
   {
     "idCategorie": 4373,
     "typeEvenement": 13,
-    "idEvenement": 38272,
-    "idSeance": 230033,
+    "idEvenement": 38278,
+    "idSeance": 230201,
     "dateHeure": "2027-05-08T14:30:00",
     "idSalle": [
       "HL",
       "Henri Langlois"
     ],
-    "dureeSeance": 165,
+    "dureeSeance": 180,
     "items": [
       {
-        "idFilm": 69181,
+        "idFilm": 156144,
         "ordre": 1,
-        "idSeance": 230033,
-        "idCopie": 32945,
-        "duree": 135,
+        "idSeance": 230201,
+        "idCopie": 32947,
+        "duree": 151,
         "version": "",
         "format": "",
         "dateDebut": "2027-05-08T12:30:00.000Z"
       }
-    ]
+    ],
+    "mention": "Séance présentée par Justine Triet (sous réserve)"
   },
   {
     "idCategorie": 4373,
     "typeEvenement": 13,
-    "idEvenement": 38275,
-    "idSeance": 230034,
-    "dateHeure": "2027-05-08T17:15:00",
+    "idEvenement": 38277,
+    "idSeance": 230203,
+    "dateHeure": "2027-05-08T19:00:00",
     "idSalle": [
       "HL",
       "Henri Langlois"
     ],
-    "dureeSeance": 150,
+    "dureeSeance": 225,
     "items": [
       {
-        "idFilm": 102038,
+        "idFilm": 119937,
         "ordre": 1,
-        "idSeance": 230034,
-        "idCopie": 18262,
-        "duree": 113,
-        "version": "VOSTF",
-        "format": "35 mm",
-        "dateDebut": "2027-05-08T15:15:00.000Z"
-      }
-    ]
-  },
-  {
-    "idCategorie": 4373,
-    "typeEvenement": 13,
-    "idEvenement": 38273,
-    "idSeance": 230035,
-    "dateHeure": "2027-05-08T20:00:00",
-    "idSalle": [
-      "HL",
-      "Henri Langlois"
-    ],
-    "dureeSeance": 120,
-    "items": [
-      {
-        "idFilm": 85658,
-        "ordre": 1,
-        "idSeance": 230035,
-        "idCopie": 8603,
-        "duree": 81,
-        "version": "VOSTF",
-        "format": "35 mm",
-        "dateDebut": "2027-05-08T18:00:00.000Z"
+        "idSeance": 230203,
+        "idCopie": 32946,
+        "duree": 187,
+        "version": "",
+        "format": "",
+        "dateDebut": "2027-05-08T17:00:00.000Z"
       }
     ]
   },
@@ -487,21 +464,21 @@
   {
     "idCategorie": 4373,
     "typeEvenement": 13,
-    "idEvenement": 38278,
-    "idSeance": 230201,
+    "idEvenement": 38272,
+    "idSeance": 230033,
     "dateHeure": "2027-05-15T14:30:00",
     "idSalle": [
       "HL",
       "Henri Langlois"
     ],
-    "dureeSeance": 180,
+    "dureeSeance": 165,
     "items": [
       {
-        "idFilm": 156144,
+        "idFilm": 69181,
         "ordre": 1,
-        "idSeance": 230201,
-        "idCopie": 32947,
-        "duree": 151,
+        "idSeance": 230033,
+        "idCopie": 32945,
+        "duree": 135,
         "version": "",
         "format": "",
         "dateDebut": "2027-05-15T12:30:00.000Z"
@@ -511,24 +488,48 @@
   {
     "idCategorie": 4373,
     "typeEvenement": 13,
-    "idEvenement": 38277,
-    "idSeance": 230203,
-    "dateHeure": "2027-05-15T19:00:00",
+    "idEvenement": 38275,
+    "idSeance": 230034,
+    "dateHeure": "2027-05-15T17:15:00",
     "idSalle": [
       "HL",
       "Henri Langlois"
     ],
-    "dureeSeance": 225,
+    "dureeSeance": 150,
     "items": [
       {
-        "idFilm": 119937,
+        "idFilm": 102038,
         "ordre": 1,
-        "idSeance": 230203,
-        "idCopie": 32946,
-        "duree": 187,
-        "version": "",
-        "format": "",
-        "dateDebut": "2027-05-15T17:00:00.000Z"
+        "idSeance": 230034,
+        "idCopie": 18262,
+        "duree": 113,
+        "version": "VOSTF",
+        "format": "35 mm",
+        "dateDebut": "2027-05-15T15:15:00.000Z"
+      }
+    ]
+  },
+  {
+    "idCategorie": 4373,
+    "typeEvenement": 13,
+    "idEvenement": 38273,
+    "idSeance": 230035,
+    "dateHeure": "2027-05-15T20:00:00",
+    "idSalle": [
+      "HL",
+      "Henri Langlois"
+    ],
+    "dureeSeance": 120,
+    "items": [
+      {
+        "idFilm": 85658,
+        "ordre": 1,
+        "idSeance": 230035,
+        "idCopie": 8603,
+        "duree": 81,
+        "version": "VOSTF",
+        "format": "35 mm",
+        "dateDebut": "2027-05-15T18:00:00.000Z"
       }
     ]
   },
@@ -543,6 +544,7 @@
       "Henri Langlois"
     ],
     "dureeSeance": 150,
+    "typeAssoc": 118,
     "items": [
       {
         "idFilm": 32008,
@@ -554,6 +556,24 @@
         "format": "DCP",
         "dateDebut": "2027-05-16T12:30:00.000Z",
         "restauration": true
+      }
+    ]
+  },
+  {
+    "idCategorie": 4402,
+    "typeEvenement": 14,
+    "idEvenement": 38548,
+    "idSeance": 233671,
+    "dateHeure": "2027-05-16T14:30:00",
+    "idSalle": [
+      "HL",
+      "Henri Langlois"
+    ],
+    "dureeSeance": 60,
+    "typeAssoc": 118,
+    "items": [
+      {
+        "ordre": 2
       }
     ]
   },
