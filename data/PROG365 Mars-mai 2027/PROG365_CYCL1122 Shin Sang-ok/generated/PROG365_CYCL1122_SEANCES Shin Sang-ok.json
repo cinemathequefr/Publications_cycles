@@ -76,31 +76,7 @@
     ]
   },
   {
-    "idCategorie": 4264,
-    "typeEvenement": 13,
-    "idEvenement": 37386,
-    "idSeance": 231863,
-    "dateHeure": "2027-05-06T21:15:00",
-    "idSalle": [
-      "GF",
-      "Georges Franju"
-    ],
-    "dureeSeance": 180,
-    "items": [
-      {
-        "idFilm": 155957,
-        "ordre": 1,
-        "idSeance": 231863,
-        "idCopie": 32326,
-        "duree": 143,
-        "version": "VOSTF",
-        "format": "35 mm",
-        "dateDebut": "2027-05-06T19:15:00.000Z"
-      }
-    ]
-  },
-  {
-    "idCategorie": 4264,
+    "idCategorie": 4405,
     "typeEvenement": 13,
     "idEvenement": 38478,
     "idSeance": 231951,
@@ -109,29 +85,41 @@
       "JE",
       "Jean Epstein"
     ],
-    "dureeSeance": 30,
+    "dureeSeance": 120,
     "items": [
       {
         "idFilm": 156178,
-        "ordre": 1
+        "ordre": 1,
+        "idSeance": 231951,
+        "idCopie": 33078,
+        "duree": 114,
+        "version": "VO",
+        "format": "35 mm",
+        "dateDebut": "2027-05-07T16:30:00.000Z"
       }
     ]
   },
   {
-    "idCategorie": 4264,
+    "idCategorie": 4405,
     "typeEvenement": 13,
     "idEvenement": 38480,
     "idSeance": 231952,
-    "dateHeure": "2027-05-07T20:30:00",
+    "dateHeure": "2027-05-07T21:00:00",
     "idSalle": [
       "JE",
       "Jean Epstein"
     ],
-    "dureeSeance": 30,
+    "dureeSeance": 105,
     "items": [
       {
         "idFilm": 156179,
-        "ordre": 1
+        "ordre": 1,
+        "idSeance": 231952,
+        "idCopie": 33077,
+        "duree": 94,
+        "version": "VO",
+        "format": "DCP",
+        "dateDebut": "2027-05-07T19:00:00.000Z"
       }
     ]
   },
@@ -210,58 +198,9 @@
   {
     "idCategorie": 4264,
     "typeEvenement": 13,
-    "idEvenement": 37399,
-    "idSeance": 230054,
-    "dateHeure": "2027-05-09T15:00:00",
-    "idSalle": [
-      "JE",
-      "Jean Epstein"
-    ],
-    "dureeSeance": 135,
-    "items": [
-      {
-        "idFilm": 155968,
-        "ordre": 1,
-        "idSeance": 230054,
-        "idCopie": 32323,
-        "duree": 109,
-        "version": "VO",
-        "format": "DCP",
-        "dateDebut": "2027-05-09T13:00:00.000Z"
-      }
-    ]
-  },
-  {
-    "idCategorie": 4264,
-    "typeEvenement": 13,
-    "idEvenement": 37387,
-    "idSeance": 231850,
-    "dateHeure": "2027-05-09T17:15:00",
-    "idSalle": [
-      "JE",
-      "Jean Epstein"
-    ],
-    "dureeSeance": 165,
-    "items": [
-      {
-        "idFilm": 155958,
-        "ordre": 1,
-        "idSeance": 231850,
-        "idCopie": 32331,
-        "duree": 133,
-        "version": "VO",
-        "format": "DCP",
-        "dateDebut": "2027-05-09T15:15:00.000Z",
-        "restauration": true
-      }
-    ]
-  },
-  {
-    "idCategorie": 4264,
-    "typeEvenement": 13,
     "idEvenement": 37408,
-    "idSeance": 231935,
-    "dateHeure": "2027-05-09T20:00:00",
+    "idSeance": 233683,
+    "dateHeure": "2027-05-09T15:00:00",
     "idSalle": [
       "JE",
       "Jean Epstein"
@@ -271,10 +210,58 @@
       {
         "idFilm": 155975,
         "ordre": 1,
-        "idSeance": 231935,
+        "idSeance": 233683,
         "idCopie": 32330,
         "duree": 100,
         "version": "VO",
+        "format": "35 mm",
+        "dateDebut": "2027-05-09T13:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "idCategorie": 4264,
+    "typeEvenement": 13,
+    "idEvenement": 37399,
+    "idSeance": 233682,
+    "dateHeure": "2027-05-09T17:30:00",
+    "idSalle": [
+      "GF",
+      "Georges Franju"
+    ],
+    "dureeSeance": 135,
+    "items": [
+      {
+        "idFilm": 155968,
+        "ordre": 1,
+        "idSeance": 233682,
+        "idCopie": 32323,
+        "duree": 109,
+        "version": "VO",
+        "format": "DCP",
+        "dateDebut": "2027-05-09T15:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "idCategorie": 4264,
+    "typeEvenement": 13,
+    "idEvenement": 37386,
+    "idSeance": 233681,
+    "dateHeure": "2027-05-09T20:00:00",
+    "idSalle": [
+      "GF",
+      "Georges Franju"
+    ],
+    "dureeSeance": 180,
+    "items": [
+      {
+        "idFilm": 155957,
+        "ordre": 1,
+        "idSeance": 233681,
+        "idCopie": 32326,
+        "duree": 143,
+        "version": "VOSTF",
         "format": "35 mm",
         "dateDebut": "2027-05-09T18:00:00.000Z"
       }
@@ -320,10 +307,10 @@
         "idFilm": 155974,
         "ordre": 1,
         "idSeance": 231865,
-        "idCopie": 32333,
+        "idCopie": 32332,
         "duree": 124,
         "version": "VO",
-        "format": "35 mm",
+        "format": "DCP",
         "dateDebut": "2027-05-12T18:45:00.000Z"
       }
     ]
@@ -344,10 +331,10 @@
         "idFilm": 155976,
         "ordre": 1,
         "idSeance": 230130,
-        "idCopie": 32335,
-        "duree": 83,
+        "idCopie": 32334,
+        "duree": 85,
         "version": "VO",
-        "format": "35 mm",
+        "format": "DCP",
         "dateDebut": "2027-05-13T16:30:00.000Z"
       }
     ]
