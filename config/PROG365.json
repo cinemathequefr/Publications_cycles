@@ -377,16 +377,34 @@
       "titreCycle": "Patrick Bokanowski",
       "_charge_prog": "",
       "isReg": false,
-      "triSousCycles": false,
+      "triSousCycles": true,
       "type": null,
       "sousCycles": [
         {
-          "titre": "Les films",
-          "cats": [4350, 4376, 4377, 4378, 4379, 4381],
+          "titre": "Programme 1",
+          "cats": [4378],
           "tri": 2,
           "printNoMT": false
         },
-        { "titre": "Rencontres et conférences", "cats": [4360], "tri": 4 }
+        {
+          "titre": "Programme 2",
+          "cats": [4379],
+          "tri": 2,
+          "printNoMT": false
+        },
+        {
+          "titre": "Programme 3",
+          "cats": [4376],
+          "tri": 2,
+          "printNoMT": false
+        },
+        {
+          "titre": "Programme 4",
+          "cats": [4377],
+          "tri": 2,
+          "printNoMT": false
+        },
+        { "titre": "Rencontres et conférences", "cats": [4350, 4360], "tri": 4 }
       ],
       "excludeSeances": [],
       "restaurations": [],
