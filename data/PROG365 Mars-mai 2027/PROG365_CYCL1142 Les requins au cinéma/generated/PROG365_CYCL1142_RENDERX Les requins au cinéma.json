@@ -39,73 +39,59 @@
           ]
         },
         {
-          "idFilm": 156031,
-          "content": [
-            {
-              "idFilm": 156031,
-              "ordre": 1,
-              "titre": "Dents d'acier",
-              "art": "Les",
-              "titreVo": "Tintorera",
-              "realisateurs": "René Cardona Jr.",
-              "pays": "Mexique-Grande-Bretagne",
-              "annee": 1977,
-              "duree": 87,
-              "version": "VOSTF",
-              "format": "35 mm",
-              "adaptation": "D'après le roman _Tintorera_ de Ramón Bravo.",
-              "generique": [
-                "Hugo Stiglitz",
-                "Susan George",
-                "Fiona Lewis"
-              ],
-              "miniTexte": "La _sharkmania_ gagne les plages mexicaines, mais René Cardona Jr. n'entend pas laisser un requin gâcher trop vite les vacances. Hugo Stiglitz et Andrés García ont donc largement le temps de goûter aux joies de l'amour libre avant que la tintorera (le « requin bleu ») du titre ne se rappelle à leur bon souvenir. Un rejeton érotico-balnéaire de _Jaws_, pur produit de son époque."
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 231222,
-              "dateHeure": "2027-04-02T21:00:00",
-              "idSalle": "JE"
-            }
-          ]
-        },
-        {
-          "idFilm": 36385,
-          "content": [
+          "groupe": [
             {
               "idFilm": 36385,
-              "ordre": 1,
-              "titre": "Dents de la mer",
-              "art": "Les",
-              "titreVo": "Jaws",
-              "realisateurs": "Steven Spielberg",
-              "pays": "États-Unis",
-              "annee": 1975,
-              "duree": 124,
-              "version": "VOSTF",
-              "format": "DCP",
-              "adaptation": "D'après le roman _Les Dents de la mer_ de Peter Benchley.",
-              "generique": [
-                "Richard Dreyfuss",
-                "Roy Scheider",
-                "Robert Shaw"
-              ],
-              "isFocus": true,
-              "miniTexte": "« _You're gonna need a bigger boat..._ » Été 1975, _Les Dents de la mer_ sort sur les écrans et sème la panique sur les plages. Trois hommes s'unissent pour chasser un grand requin blanc dans une petite station balnéaire. Passé maître dans l'art de suggérer la menace avant de la montrer, Spielberg orchestre la montée de l'angoisse. _Jump scare_, effets spéciaux spectaculaires, BO entêtante signée John Williams, Roy Scheider obsessionnel et charismatique : l'un des premiers blockbusters, qui propulsera son jeune cinéaste au sommet de Hollywood."
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 229087,
-              "dateHeure": "2027-03-31T20:00:00",
-              "idSalle": "HL",
-              "mention": "Ouverture de la rétrospective"
+              "content": [
+                {
+                  "idFilm": 36385,
+                  "ordre": 1,
+                  "titre": "Dents de la mer",
+                  "art": "Les",
+                  "titreVo": "Jaws",
+                  "realisateurs": "Steven Spielberg",
+                  "pays": "États-Unis",
+                  "annee": 1975,
+                  "duree": 124,
+                  "version": "VOSTF",
+                  "format": "DCP",
+                  "adaptation": "D'après le roman _Les Dents de la mer_ de Peter Benchley.",
+                  "generique": [
+                    "Richard Dreyfuss",
+                    "Roy Scheider",
+                    "Robert Shaw"
+                  ],
+                  "isFocus": true,
+                  "miniTexte": "« _You're gonna need a bigger boat..._ » Été 1975, _Les Dents de la mer_ sort sur les écrans et sème la panique sur les plages. Trois hommes s'unissent pour chasser un grand requin blanc dans une petite station balnéaire. Passé maître dans l'art de suggérer la menace avant de la montrer, Spielberg orchestre la montée de l'angoisse. _Jump scare_, effets spéciaux spectaculaires, BO entêtante signée John Williams, Roy Scheider obsessionnel et charismatique : l'un des premiers blockbusters, qui propulsera son jeune cinéaste au sommet de Hollywood."
+                }
+              ]
             },
             {
-              "idSeance": 233676,
-              "dateHeure": "2027-04-03T14:30:00",
-              "idSalle": "HL"
+              "idEvenement": 38170,
+              "content": [
+                {
+                  "idConf": 38170,
+                  "ordre": 2,
+                  "titre": "Dialogue avec Jenny He",
+                  "typeConference": "Dialogue"
+                }
+              ],
+              "seances": [
+                {
+                  "idSeance": 229087,
+                  "dateHeure": "2027-03-31T20:00:00",
+                  "idSalle": "HL",
+                  "mention": "Ouverture de la rétrospective",
+                  "mentionAssoc": "Film seul"
+                },
+                {
+                  "idSeance": 233676,
+                  "typeAssoc": 118,
+                  "dateHeure": "2027-04-03T14:30:00",
+                  "idSalle": "HL",
+                  "mentionAssoc": "Film + dialogue"
+                }
+              ]
             }
           ]
         },
@@ -165,38 +151,6 @@
             {
               "idSeance": 229328,
               "dateHeure": "2027-04-09T19:00:00",
-              "idSalle": "JE"
-            }
-          ]
-        },
-        {
-          "idFilm": 59530,
-          "content": [
-            {
-              "idFilm": 59530,
-              "ordre": 1,
-              "titre": "Mort au large",
-              "art": "La",
-              "titreVo": "Ultimo squalo",
-              "artVo": "L'",
-              "realisateurs": "Enzo G. Castellari",
-              "pays": "Italie",
-              "annee": 1981,
-              "duree": 90,
-              "version": "VF",
-              "format": "35 mm",
-              "generique": [
-                "Vic Morrow",
-                "James Franciscus",
-                "Micaela Pignatelli"
-              ],
-              "miniTexte": "À South Bay, une compétition de planche à voile vire au cauchemar après plusieurs attaques meurtrières. Les ingrédients de _Jaws_ traversent l'Atlantique devant la caméra d'Enzo G. Castellari, qui les accommode à la vigueur du cinéma de genre italien. Une série B généreuse et spectaculaire, née dans le sillage du succès de Spielberg."
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 229160,
-              "dateHeure": "2027-04-02T19:00:00",
               "idSalle": "JE"
             }
           ]
@@ -461,36 +415,14 @@
           ]
         }
       ]
-    },
-    {
-      "tri": 4,
-      "titreSousCycle": "Rencontres et conférences",
-      "items": [
-        {
-          "idConf": 38170,
-          "content": [
-            {
-              "idConf": 38170,
-              "titre": "Dialogue avec Jenny He",
-              "typeConference": "Dialogue"
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 233679,
-              "dateHeure": "2027-04-03T17:00:00",
-              "idSalle": "HL"
-            }
-          ]
-        }
-      ]
     }
   ],
   "syntheseAction": {
     "Séances avec dialogue": [
       {
+        "titreFilms": "Les Dents de la mer",
         "mention": "avec Jenny He",
-        "dateHeure": "2027-04-03T17:00:00"
+        "dateHeure": "2027-04-03T14:30:00"
       },
       {
         "titreFilms": "Rencontres du troisième type",
