@@ -1,7 +1,7 @@
 {
   "datesCycle": [
     "2027-03-03T14:30:00",
-    "2027-03-07T14:30:00"
+    "2027-03-07T17:30:00"
   ],
   "textePresentation": "",
   "sousCycles": [
@@ -33,6 +33,7 @@
               "duree": 105,
               "version": "VOSTF",
               "format": "35 mm",
+              "restauration": true,
               "generique": [
                 "Fanny Ardant",
                 "Vittorio Gassman",
@@ -43,7 +44,7 @@
           "seances": [
             {
               "idSeance": 231924,
-              "dateHeure": "2027-03-05T20:00:00",
+              "dateHeure": "2027-03-05T20:30:00",
               "idSalle": "LE"
             }
           ]
@@ -74,7 +75,7 @@
           "seances": [
             {
               "idSeance": 230986,
-              "dateHeure": "2027-03-07T14:30:00",
+              "dateHeure": "2027-03-07T17:30:00",
               "idSalle": "HL"
             }
           ]
@@ -130,8 +131,8 @@
           "seances": [
             {
               "idSeance": 230950,
-              "dateHeure": "2027-03-05T20:30:00",
-              "idSalle": "GF"
+              "dateHeure": "2027-03-05T20:00:00",
+              "idSalle": "JE"
             }
           ]
         },
@@ -161,6 +162,37 @@
               "idSeance": 230949,
               "dateHeure": "2027-03-04T20:00:00",
               "idSalle": "GF"
+            }
+          ]
+        },
+        {
+          "idFilm": 47450,
+          "content": [
+            {
+              "idFilm": 47450,
+              "ordre": 1,
+              "titre": "Docteur Popaul",
+              "realisateurs": "Claude Chabrol",
+              "pays": "France-Italie",
+              "annee": 1972,
+              "duree": 115,
+              "version": "",
+              "format": "DCP",
+              "restauration": true,
+              "adaptation": "D'après le roman _Meurtre à loisir_ de Hubert Monteilhet.",
+              "generique": [
+                "Jean-Paul Belmondo",
+                "Mia Farrow",
+                "Laura Antonelli"
+              ],
+              "miniTexte": "De la comédie de mœurs au jeu de massacre inconfortable, _Docteur Popaul_ cultive le mauvais goût, les dialogues acides et une immoralité joyeuse pour mieux tirer à boulets rouges sur la bourgeoisie. En tombeur cynique fasciné par des femmes qu'il croit pouvoir mépriser, Belmondo s'abandonne avec gourmandise à la vulgarité mordante imaginée par Claude Chabrol."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231001,
+              "dateHeure": "2027-03-07T14:30:00",
+              "idSalle": "HL"
             }
           ]
         },
@@ -250,6 +282,30 @@
           ]
         },
         {
+          "idFilm": 54318,
+          "content": [
+            {
+              "idFilm": 54318,
+              "ordre": 1,
+              "titre": "Histoires extraordinaires",
+              "realisateurs": "Roger Vadim, Louis Malle, Federico Fellini",
+              "pays": "France-Italie",
+              "annee": 1968,
+              "duree": 121,
+              "version": "",
+              "format": "DCP",
+              "restauration": true
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231941,
+              "dateHeure": "2027-03-05T21:00:00",
+              "idSalle": "GF"
+            }
+          ]
+        },
+        {
           "idFilm": 57233,
           "content": [
             {
@@ -277,6 +333,77 @@
           ]
         },
         {
+          "idEvenement": 38533,
+          "content": [
+            {
+              "idFilm": 156198,
+              "ordre": 1,
+              "titre": "Pauvre pêcheur d'étang",
+              "art": "Le",
+              "pays": "France",
+              "annee": 1956,
+              "duree": 10,
+              "version": "",
+              "format": "DCP",
+              "restauration": true
+            },
+            {
+              "idFilm": 156199,
+              "ordre": 2,
+              "titre": "Nez de Cléopatre",
+              "art": "Le",
+              "pays": "France",
+              "annee": 1957,
+              "duree": 18,
+              "version": "",
+              "format": "DCP",
+              "restauration": true
+            },
+            {
+              "idFilm": 103404,
+              "ordre": 3,
+              "titre": "Dany, entrez dans la danse",
+              "realisateurs": "Paula Delsol",
+              "pays": "France",
+              "annee": 1958,
+              "duree": 18,
+              "version": "",
+              "format": "DCP",
+              "restauration": true
+            },
+            {
+              "idFilm": 156200,
+              "ordre": 4,
+              "titre": "Mille et un sexes",
+              "art": "Les",
+              "pays": "France",
+              "annee": 1974,
+              "duree": 15,
+              "version": "",
+              "format": "DCP",
+              "restauration": true
+            },
+            {
+              "idFilm": 156201,
+              "ordre": 5,
+              "titre": "Réussir au féminin",
+              "pays": "France",
+              "annee": 1985,
+              "duree": 22,
+              "version": "",
+              "format": "DCP",
+              "restauration": true
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 230912,
+              "dateHeure": "2027-03-04T16:00:00",
+              "idSalle": "GF"
+            }
+          ]
+        },
+        {
           "idFilm": 156108,
           "content": [
             {
@@ -294,8 +421,96 @@
           "seances": [
             {
               "idSeance": 230882,
-              "dateHeure": "2027-03-03T18:00:00",
+              "dateHeure": "2027-03-03T17:00:00",
               "idSalle": "JE"
+            }
+          ]
+        },
+        {
+          "idFilm": 37639,
+          "content": [
+            {
+              "idFilm": 37639,
+              "ordre": 1,
+              "titre": "Tendre et folle adolescence",
+              "titreVo": "Otōto",
+              "realisateurs": "Kon Ichikawa",
+              "pays": "Japon",
+              "annee": 1960,
+              "duree": 98,
+              "version": "VOSTF",
+              "format": "DCP",
+              "restauration": true,
+              "generique": [
+                "Keiko Kishi",
+                "Hiroshi Kawaguchi",
+                "Kinuyo Tanaka"
+              ]
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 233695,
+              "dateHeure": "2027-03-04T20:00:00",
+              "idSalle": "JE"
+            }
+          ]
+        },
+        {
+          "idFilm": 51490,
+          "content": [
+            {
+              "idFilm": 51490,
+              "ordre": 1,
+              "titre": "Tout ça ne vaut pas l'amour",
+              "realisateurs": "Jacques Tourneur",
+              "pays": "France",
+              "annee": 1931,
+              "duree": 97,
+              "version": "",
+              "format": "DCP",
+              "restauration": true,
+              "generique": [
+                "Josseline Gaël",
+                "Marcel Lévesque",
+                "Jean Gabin"
+              ]
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 233697,
+              "dateHeure": "2027-03-04T15:00:00",
+              "idSalle": "LE"
+            }
+          ]
+        },
+        {
+          "idFilm": 51297,
+          "content": [
+            {
+              "idFilm": 51297,
+              "ordre": 1,
+              "titre": "Voile bleu",
+              "art": "Le",
+              "realisateurs": "Jean Stelli",
+              "pays": "France",
+              "annee": 1942,
+              "duree": 100,
+              "version": "",
+              "format": "",
+              "generique": [
+                "Gaby Morlay",
+                "Pierre Larquey",
+                "Elvire Popesco"
+              ]
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 233696,
+              "dateHeure": "2027-03-04T20:30:00",
+              "idSalle": "LE"
             }
           ]
         },

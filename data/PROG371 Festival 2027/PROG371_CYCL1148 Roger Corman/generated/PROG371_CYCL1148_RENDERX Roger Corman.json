@@ -1,7 +1,7 @@
 {
   "datesCycle": [
-    "2027-03-05T20:30:00",
-    "2027-03-05T20:30:00"
+    "2027-03-05T16:30:00",
+    "2027-03-07T17:00:00"
   ],
   "textePresentation": "",
   "sousCycles": [
@@ -9,6 +9,67 @@
       "tri": 2,
       "titreSousCycle": "Les films",
       "items": [
+        {
+          "idFilm": 32108,
+          "content": [
+            {
+              "idFilm": 32108,
+              "ordre": 1,
+              "titre": "Anges sauvages",
+              "art": "Les",
+              "titreVo": "Wild Angels",
+              "artVo": "The",
+              "realisateurs": "Roger Corman",
+              "pays": "États-Unis",
+              "annee": 1966,
+              "duree": 86,
+              "version": "VOSTF",
+              "format": "DCP",
+              "generique": [
+                "Peter Fonda",
+                "Nancy Sinatra",
+                "Bruce Dern"
+              ]
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 233702,
+              "dateHeure": "2027-03-07T17:00:00",
+              "idSalle": "JE"
+            }
+          ]
+        },
+        {
+          "idFilm": 58647,
+          "content": [
+            {
+              "idFilm": 58647,
+              "ordre": 1,
+              "titre": "Bloody Mama",
+              "realisateurs": "Roger Corman",
+              "pays": "États-Unis",
+              "annee": 1970,
+              "duree": 90,
+              "version": "VOSTF",
+              "format": "DCP",
+              "generique": [
+                "Shelley Winters",
+                "Pat Hingle",
+                "Don Stroud",
+                "Robert De Niro"
+              ],
+              "miniTexte": "L'itinéraire sanglant d'un clan de gangsters emmené par une redoutable matriarche. Hold-up, kidnappings, meurtres et inceste se succèdent au gré d'un film noir à l'humour grinçant, d'abord interdit à l'exploitation. Avec Shelley Winters, monumentale en mère castratrice, et Robert De Niro, dans l'un de ses premiers rôles."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231916,
+              "dateHeure": "2027-03-05T16:30:00",
+              "idSalle": "LE"
+            }
+          ]
+        },
         {
           "idFilm": 50213,
           "content": [
@@ -33,7 +94,7 @@
           "seances": [
             {
               "idSeance": 230951,
-              "dateHeure": "2027-03-05T20:30:00",
+              "dateHeure": "2027-03-06T20:30:00",
               "idSalle": "JE"
             }
           ]

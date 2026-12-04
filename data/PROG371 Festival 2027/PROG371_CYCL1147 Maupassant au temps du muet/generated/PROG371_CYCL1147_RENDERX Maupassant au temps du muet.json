@@ -1,6 +1,6 @@
 {
   "datesCycle": [
-    "2027-03-04T18:00:00",
+    "2027-03-04T16:15:00",
     "2027-03-04T18:00:00"
   ],
   "textePresentation": "",
@@ -9,6 +9,55 @@
       "tri": 2,
       "titreSousCycle": "Les films",
       "items": [
+        {
+          "idEvenement": 38048,
+          "content": [
+            {
+              "idFilm": 115683,
+              "ordre": 1,
+              "titre": "Main",
+              "art": "La",
+              "realisateurs": "Édouard-Émile Violet",
+              "pays": "France",
+              "annee": 1920,
+              "duree": 17,
+              "version": "INT. FR.",
+              "format": "DCP",
+              "restauration": true,
+              "adaptation": "D'après la nouvelle _La Main_ de Guy de Maupassant.",
+              "generique": [
+                "Mangin",
+                "John Warriley"
+              ]
+            },
+            {
+              "idFilm": 110466,
+              "ordre": 2,
+              "titre": "Auberge",
+              "art": "L'",
+              "realisateurs": "E. B. Donatien, Édouard-Émile Violet",
+              "pays": "France",
+              "annee": 1922,
+              "duree": 39,
+              "version": "INT. FR.",
+              "format": "DCP",
+              "restauration": true,
+              "adaptation": "D'après la nouvelle _L'Auberge_ de Guy de Maupassant.",
+              "generique": [
+                "E. B. Donatien",
+                "Édouard-Émile Violet",
+                "Georges Roux"
+              ]
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231946,
+              "dateHeure": "2027-03-04T16:15:00",
+              "idSalle": "JE"
+            }
+          ]
+        },
         {
           "idFilm": 47380,
           "content": [

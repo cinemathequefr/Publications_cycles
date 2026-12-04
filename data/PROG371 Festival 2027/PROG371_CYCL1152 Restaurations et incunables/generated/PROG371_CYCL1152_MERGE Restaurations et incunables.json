@@ -7,7 +7,7 @@
         {
           "idSeance": 231924,
           "ordre": 1,
-          "dateHeure": "2027-03-05T20:00:00",
+          "dateHeure": "2027-03-05T20:30:00",
           "idSalle": [
             "LE",
             "Lotte Eisner"
@@ -29,7 +29,7 @@
         {
           "idSeance": 230986,
           "ordre": 1,
-          "dateHeure": "2027-03-07T14:30:00",
+          "dateHeure": "2027-03-07T17:30:00",
           "idSalle": [
             "HL",
             "Henri Langlois"
@@ -94,7 +94,7 @@
         {
           "idSeance": 231924,
           "ordre": 2,
-          "dateHeure": "2027-03-05T20:00:00",
+          "dateHeure": "2027-03-05T20:30:00",
           "idSalle": [
             "LE",
             "Lotte Eisner"
@@ -111,6 +111,7 @@
           "duree": 105,
           "version": "VOSTF",
           "format": "35 mm",
+          "restauration": true,
           "generique": [
             "Fanny Ardant",
             "Vittorio Gassman",
@@ -121,10 +122,10 @@
         {
           "idSeance": 230950,
           "ordre": 1,
-          "dateHeure": "2027-03-05T20:30:00",
+          "dateHeure": "2027-03-05T20:00:00",
           "idSalle": [
-            "GF",
-            "Georges Franju"
+            "JE",
+            "Jean Epstein"
           ],
           "dureeSeance": 120,
           "idCategorie": 4348,
@@ -168,6 +169,63 @@
             "Philippe Ambrosini"
           ],
           "textes": []
+        },
+        {
+          "idSeance": 230912,
+          "ordre": 3,
+          "dateHeure": "2027-03-04T16:00:00",
+          "idSalle": [
+            "GF",
+            "Georges Franju"
+          ],
+          "dureeSeance": 30,
+          "idCategorie": 4348,
+          "idEvenement": 38533,
+          "typeEvenement": 13,
+          "idFilm": 103404,
+          "titre": "Dany, entrez dans la danse",
+          "realisateurs": "Paula Delsol",
+          "annee": 1958,
+          "pays": "France",
+          "duree": 18,
+          "version": "",
+          "format": "DCP",
+          "restauration": true,
+          "textes": []
+        },
+        {
+          "idSeance": 231001,
+          "ordre": 1,
+          "dateHeure": "2027-03-07T14:30:00",
+          "idSalle": [
+            "HL",
+            "Henri Langlois"
+          ],
+          "dureeSeance": 150,
+          "idCategorie": 4348,
+          "idEvenement": 38232,
+          "typeEvenement": 13,
+          "idFilm": 47450,
+          "titre": "Docteur Popaul",
+          "realisateurs": "Claude Chabrol",
+          "annee": 1972,
+          "pays": "France-Italie",
+          "duree": 115,
+          "version": "",
+          "format": "DCP",
+          "restauration": true,
+          "generique": [
+            "Jean-Paul Belmondo",
+            "Mia Farrow",
+            "Laura Antonelli"
+          ],
+          "adaptation": "D'après le roman _Meurtre à loisir_ de Hubert Monteilhet.",
+          "textes": [
+            {
+              "typeTexte": 1000,
+              "texte": "De la comédie de mœurs au jeu de massacre inconfortable, _Docteur Popaul_ cultive le mauvais goût, les dialogues acides et une immoralité joyeuse pour mieux tirer à boulets rouges sur la bourgeoisie. En tombeur cynique fasciné par des femmes qu'il croit pouvoir mépriser, Belmondo s'abandonne avec gourmandise à la vulgarité mordante imaginée par Claude Chabrol."
+            }
+          ]
         },
         {
           "idSeance": 231985,
@@ -253,6 +311,52 @@
           "textes": []
         },
         {
+          "idSeance": 231941,
+          "ordre": 1,
+          "dateHeure": "2027-03-05T21:00:00",
+          "idSalle": [
+            "GF",
+            "Georges Franju"
+          ],
+          "dureeSeance": 150,
+          "idCategorie": 4348,
+          "idEvenement": 38353,
+          "typeEvenement": 13,
+          "idFilm": 54318,
+          "titre": "Histoires extraordinaires",
+          "realisateurs": "Roger Vadim, Louis Malle, Federico Fellini",
+          "annee": 1968,
+          "pays": "France-Italie",
+          "duree": 121,
+          "version": "",
+          "format": "DCP",
+          "restauration": true,
+          "textes": []
+        },
+        {
+          "idSeance": 230912,
+          "ordre": 4,
+          "dateHeure": "2027-03-04T16:00:00",
+          "idSalle": [
+            "GF",
+            "Georges Franju"
+          ],
+          "dureeSeance": 30,
+          "idCategorie": 4348,
+          "idEvenement": 38533,
+          "typeEvenement": 13,
+          "idFilm": 156200,
+          "art": "Les",
+          "titre": "Mille et un sexes",
+          "annee": 1974,
+          "pays": "France",
+          "duree": 15,
+          "version": "",
+          "format": "DCP",
+          "restauration": true,
+          "textes": []
+        },
+        {
           "idSeance": 230877,
           "ordre": 1,
           "dateHeure": "2027-03-03T14:30:00",
@@ -279,9 +383,55 @@
           "textes": []
         },
         {
+          "idSeance": 230912,
+          "ordre": 2,
+          "dateHeure": "2027-03-04T16:00:00",
+          "idSalle": [
+            "GF",
+            "Georges Franju"
+          ],
+          "dureeSeance": 30,
+          "idCategorie": 4348,
+          "idEvenement": 38533,
+          "typeEvenement": 13,
+          "idFilm": 156199,
+          "art": "Le",
+          "titre": "Nez de Cléopatre",
+          "annee": 1957,
+          "pays": "France",
+          "duree": 18,
+          "version": "",
+          "format": "DCP",
+          "restauration": true,
+          "textes": []
+        },
+        {
+          "idSeance": 230912,
+          "ordre": 1,
+          "dateHeure": "2027-03-04T16:00:00",
+          "idSalle": [
+            "GF",
+            "Georges Franju"
+          ],
+          "dureeSeance": 30,
+          "idCategorie": 4348,
+          "idEvenement": 38533,
+          "typeEvenement": 13,
+          "idFilm": 156198,
+          "art": "Le",
+          "titre": "Pauvre pêcheur d'étang",
+          "annee": 1956,
+          "pays": "France",
+          "duree": 10,
+          "version": "",
+          "format": "DCP",
+          "restauration": true,
+          "textes": []
+        },
+        {
           "idSeance": 230882,
           "ordre": 1,
-          "dateHeure": "2027-03-03T18:00:00",
+          "dateHeure": "2027-03-03T17:00:00",
           "idSalle": [
             "JE",
             "Jean Epstein"
@@ -298,6 +448,119 @@
           "duree": 102,
           "version": "VOSTF",
           "format": "DCP",
+          "textes": []
+        },
+        {
+          "idSeance": 230912,
+          "ordre": 5,
+          "dateHeure": "2027-03-04T16:00:00",
+          "idSalle": [
+            "GF",
+            "Georges Franju"
+          ],
+          "dureeSeance": 30,
+          "idCategorie": 4348,
+          "idEvenement": 38533,
+          "typeEvenement": 13,
+          "idFilm": 156201,
+          "titre": "Réussir au féminin",
+          "annee": 1985,
+          "pays": "France",
+          "duree": 22,
+          "version": "",
+          "format": "DCP",
+          "restauration": true,
+          "textes": []
+        },
+        {
+          "idSeance": 233695,
+          "ordre": 1,
+          "dateHeure": "2027-03-04T20:00:00",
+          "idSalle": [
+            "JE",
+            "Jean Epstein"
+          ],
+          "dureeSeance": 135,
+          "idCategorie": 4348,
+          "idEvenement": 38209,
+          "typeEvenement": 13,
+          "idFilm": 37639,
+          "titre": "Tendre et folle adolescence",
+          "titreVo": "Otōto",
+          "titreNx": "おとうと",
+          "realisateurs": "Kon Ichikawa",
+          "annee": 1960,
+          "pays": "Japon",
+          "duree": 98,
+          "version": "VOSTF",
+          "format": "DCP",
+          "restauration": true,
+          "generique": [
+            "Keiko Kishi",
+            "Hiroshi Kawaguchi",
+            "Kinuyo Tanaka"
+          ],
+          "textes": [
+            {
+              "typeTexte": 99,
+              "texte": "Le directeur de la photographie Kazuo Miyagawa met au point pour ce film la technique du « développement sans blanchiment » permettant d'obtenir des couleurs désaturées."
+            }
+          ]
+        },
+        {
+          "idSeance": 233697,
+          "ordre": 1,
+          "dateHeure": "2027-03-04T15:00:00",
+          "idSalle": [
+            "LE",
+            "Lotte Eisner"
+          ],
+          "dureeSeance": 135,
+          "idCategorie": 4348,
+          "idEvenement": 38288,
+          "typeEvenement": 13,
+          "idFilm": 51490,
+          "titre": "Tout ça ne vaut pas l'amour",
+          "realisateurs": "Jacques Tourneur",
+          "annee": 1931,
+          "pays": "France",
+          "duree": 97,
+          "version": "",
+          "format": "DCP",
+          "restauration": true,
+          "generique": [
+            "Josseline Gaël",
+            "Marcel Lévesque",
+            "Jean Gabin"
+          ],
+          "textes": []
+        },
+        {
+          "idSeance": 233696,
+          "ordre": 1,
+          "dateHeure": "2027-03-04T20:30:00",
+          "idSalle": [
+            "LE",
+            "Lotte Eisner"
+          ],
+          "dureeSeance": 135,
+          "idCategorie": 4348,
+          "idEvenement": 38354,
+          "typeEvenement": 13,
+          "idFilm": 51297,
+          "art": "Le",
+          "titre": "Voile bleu",
+          "realisateurs": "Jean Stelli",
+          "annee": 1942,
+          "pays": "France",
+          "duree": 100,
+          "version": "",
+          "format": "",
+          "generique": [
+            "Gaby Morlay",
+            "Pierre Larquey",
+            "Elvire Popesco"
+          ],
           "textes": []
         },
         {
