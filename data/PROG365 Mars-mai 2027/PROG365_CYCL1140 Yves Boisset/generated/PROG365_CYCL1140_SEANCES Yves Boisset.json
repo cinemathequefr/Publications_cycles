@@ -2,28 +2,26 @@
   {
     "idCategorie": 4326,
     "typeEvenement": 13,
-    "idEvenement": 37601,
-    "idSeance": 231230,
+    "idEvenement": 37600,
+    "idSeance": 233734,
     "dateHeure": "2027-03-11T20:00:00",
     "idSalle": [
       "HL",
       "Henri Langlois"
     ],
-    "dureeSeance": 135,
-    "typeSeance": 44,
+    "dureeSeance": 150,
     "items": [
       {
-        "idFilm": 46933,
+        "idFilm": 46654,
         "ordre": 1,
-        "idSeance": 231230,
-        "idCopie": 32902,
-        "duree": 100,
+        "idSeance": 233734,
+        "idCopie": 32901,
+        "duree": 124,
         "version": "",
-        "format": "35 mm",
+        "format": "DCP",
         "dateDebut": "2027-03-11T19:00:00.000Z"
       }
-    ],
-    "mention": "Ouverture de la rétrospective"
+    ]
   },
   {
     "idCategorie": 4326,
@@ -148,9 +146,33 @@
   {
     "idCategorie": 4326,
     "typeEvenement": 13,
-    "idEvenement": 37602,
-    "idSeance": 231237,
+    "idEvenement": 37601,
+    "idSeance": 233736,
     "dateHeure": "2027-03-17T18:30:00",
+    "idSalle": [
+      "GF",
+      "Georges Franju"
+    ],
+    "dureeSeance": 135,
+    "items": [
+      {
+        "idFilm": 46933,
+        "ordre": 1,
+        "idSeance": 233736,
+        "idCopie": 32902,
+        "duree": 100,
+        "version": "",
+        "format": "35 mm",
+        "dateDebut": "2027-03-17T17:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "idCategorie": 4326,
+    "typeEvenement": 13,
+    "idEvenement": 37602,
+    "idSeance": 233737,
+    "dateHeure": "2027-03-17T20:45:00",
     "idSalle": [
       "GF",
       "Georges Franju"
@@ -160,35 +182,11 @@
       {
         "idFilm": 46937,
         "ordre": 1,
-        "idSeance": 231237,
+        "idSeance": 233737,
         "idCopie": 22274,
         "duree": 97,
         "version": "VO",
         "format": "35 mm",
-        "dateDebut": "2027-03-17T17:30:00.000Z"
-      }
-    ]
-  },
-  {
-    "idCategorie": 4326,
-    "typeEvenement": 13,
-    "idEvenement": 37600,
-    "idSeance": 231236,
-    "dateHeure": "2027-03-17T20:45:00",
-    "idSalle": [
-      "GF",
-      "Georges Franju"
-    ],
-    "dureeSeance": 150,
-    "items": [
-      {
-        "idFilm": 46654,
-        "ordre": 1,
-        "idSeance": 231236,
-        "idCopie": 32901,
-        "duree": 124,
-        "version": "",
-        "format": "DCP",
         "dateDebut": "2027-03-17T19:45:00.000Z"
       }
     ]
