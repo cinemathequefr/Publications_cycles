@@ -66,7 +66,7 @@
         "idSeance": 230987,
         "idCopie": 32004,
         "duree": 68,
-        "version": "INT. FR.",
+        "version": "INT. ANG.",
         "format": "DCP",
         "dateDebut": "2027-03-04T13:00:00.000Z",
         "restauration": true
@@ -269,6 +269,30 @@
   {
     "idCategorie": 4348,
     "typeEvenement": 13,
+    "idEvenement": 38354,
+    "idSeance": 233696,
+    "dateHeure": "2027-03-04T20:00:00",
+    "idSalle": [
+      "LE",
+      "Lotte Eisner"
+    ],
+    "dureeSeance": 135,
+    "items": [
+      {
+        "idFilm": 51297,
+        "ordre": 1,
+        "idSeance": 233696,
+        "idCopie": 32989,
+        "duree": 100,
+        "version": "",
+        "format": "",
+        "dateDebut": "2027-03-04T19:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "idCategorie": 4348,
+    "typeEvenement": 13,
     "idEvenement": 38209,
     "idSeance": 233695,
     "dateHeure": "2027-03-04T20:30:00",
@@ -288,30 +312,6 @@
         "format": "DCP",
         "dateDebut": "2027-03-04T19:30:00.000Z",
         "restauration": true
-      }
-    ]
-  },
-  {
-    "idCategorie": 4348,
-    "typeEvenement": 13,
-    "idEvenement": 38354,
-    "idSeance": 233696,
-    "dateHeure": "2027-03-04T20:30:00",
-    "idSalle": [
-      "LE",
-      "Lotte Eisner"
-    ],
-    "dureeSeance": 135,
-    "items": [
-      {
-        "idFilm": 51297,
-        "ordre": 1,
-        "idSeance": 233696,
-        "idCopie": 32989,
-        "duree": 100,
-        "version": "",
-        "format": "",
-        "dateDebut": "2027-03-04T19:30:00.000Z"
       }
     ]
   },
