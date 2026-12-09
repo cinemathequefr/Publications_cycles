@@ -2,63 +2,325 @@
   "textePresentation": "",
   "sousCycles": [
     {
-      "tri": 4,
+      "tri": 2,
       "titreSousCycle": "Les films",
       "items": [
         {
-          "idFilm": 106512,
+          "idFilm": 112549,
           "content": [
             {
-              "idFilm": 106512,
+              "idFilm": 112549,
               "ordre": 1,
-              "titre": "Mia et le Migou",
-              "realisateurs": "Jacques-Rémy Girerd",
-              "pays": "France-Italie-Grande-Bretagne",
-              "annee": 2008,
-              "duree": 91,
-              "version": "",
-              "format": "35 mm",
+              "titre": "Arrietty : Le Petit Monde des chapardeurs",
+              "titreVo": "Karigurashi no Arietti",
+              "realisateurs": "Hiromasa Yonebayashi",
+              "pays": "Japon",
+              "annee": 2010,
+              "duree": 94,
+              "version": "VF",
+              "format": "DCP",
               "ageMinimal": 6,
-              "miniTexte": "Mia, 10 ans, part à travers la montagne et la forêt d'Amérique du sud à la recherche de son père. Elle croise le chemin d'un garçon délaissé et d'un migou, créature espiègle qui protège la forêt. Un conte initiatique qui mêle aventures, écologie, famille et amitié, et aux dessins joyeusement colorés."
+              "adaptation": "D'après le roman _The Borrowers_ de Mary Norton.",
+              "miniTexte": "L'amitié entre un jeune garçon et la minuscule Arrietty, du peuple des Chapardeurs, qui vivent cachés dans les planchers des maisons. Hiromasa Yonebayashi adapte (avec Miyazaki au scénario) la série de _fantasy_ de Mary Morton et s'imprègne des thématiques (respect de l'environnement et des plus démunis), de l'univers délicat, et de la poésie du studio Ghibli."
             }
           ],
           "seances": [
             {
-              "idSeance": 228580,
-              "dateHeure": "2027-03-10T15:00:00",
+              "idSeance": 233752,
+              "dateHeure": "2027-04-07T15:00:00",
               "idSalle": "GF",
               "ageMinimal": 6
             }
           ]
         },
         {
-          "idFilm": 51561,
+          "idFilm": 57769,
           "content": [
             {
-              "idFilm": 51561,
+              "idFilm": 57769,
               "ordre": 1,
-              "titre": "Jacquot de Nantes",
-              "realisateurs": "Agnès Varda",
-              "pays": "France",
-              "annee": 1991,
-              "duree": 118,
-              "version": "",
+              "titre": "Cadet d'eau douce",
+              "titreVo": "Steamboat Bill, Jr.",
+              "realisateurs": "Buster Keaton, Charles F. Riesner",
+              "pays": "États-Unis",
+              "annee": 1928,
+              "duree": 70,
+              "version": "INT. FR.",
               "format": "DCP",
-              "ageMinimal": 8,
+              "ageMinimal": 6,
               "generique": [
-                "Philippe Maron",
-                "Édouard Joubeaud",
-                "Laurent Monnier"
+                "Buster Keaton",
+                "Ernest Torrence",
+                "Marion Byron"
               ],
-              "miniTexte": "Agnès Varda replonge en images dans les souvenirs de Jacques Demy, depuis ses rêves de cinéma façonnés dès l'enfance. À travers des séquences intimes, extraits de films, ou scènes de fiction qui composent un émouvant kaléidoscope, elle retrace à petites touches la vie de l'homme, du mari, et de l'artiste."
+              "miniTexte": "Le génial Buster Keaton dans le rôle d'un marinier confronté à un cyclone et aux machines récalcitrantes, à bord d'un bateau vapeur sur le Mississippi. De la poésie et de la folie, et une des plus célèbres scènes du burlesque, où Buster esquive de justesse la façade d'une maison."
             }
           ],
           "seances": [
             {
-              "idSeance": 231838,
-              "dateHeure": "2027-03-14T15:00:00",
+              "idSeance": 230223,
+              "dateHeure": "2027-05-16T15:00:00",
+              "idSalle": "GF",
+              "ageMinimal": 6
+            }
+          ]
+        },
+        {
+          "idFilm": 64274,
+          "content": [
+            {
+              "idFilm": 64274,
+              "ordre": 1,
+              "titre": "Château des singes",
+              "art": "Le",
+              "realisateurs": "Jean-François Laguionie",
+              "pays": "France-Grande-Bretagne-Allemagne-Hongrie",
+              "annee": 1999,
+              "duree": 75,
+              "version": "",
+              "format": "DCP",
+              "ageMinimal": 4,
+              "adaptation": "D'après le roman _Le Baron perché_ d'Italo Calvino.",
+              "miniTexte": "Kom, un singe facétieux, vit perché dans les arbres avec son peuple, jusqu'au jour où sa curiosité l'entraîne dans le monde d'en bas. Laguionie, souvent cité comme disciple de Paul Grimault, met son savoir-faire au service d'un récit initiatique aux dessins et aux couleurs délicats, une invitation à la nouveauté doublée d'une parabole sur la tolérance."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 229756,
+              "dateHeure": "2027-04-28T15:00:00",
+              "idSalle": "GF",
+              "ageMinimal": 4
+            }
+          ]
+        },
+        {
+          "idFilm": 48037,
+          "content": [
+            {
+              "idFilm": 48037,
+              "ordre": 1,
+              "titre": "Demoiselles de Rochefort",
+              "art": "Les",
+              "realisateurs": "Jacques Demy",
+              "pays": "France",
+              "annee": 1967,
+              "duree": 120,
+              "version": "",
+              "format": "DCP",
+              "restauration": true,
+              "ageMinimal": 8,
+              "generique": [
+                "Catherine Deneuve",
+                "Françoise Dorléac",
+                "Danielle Darrieux",
+                "Jacques Perrin",
+                "Gene Kelly"
+              ],
+              "miniTexte": "Delphine et Solange, sœurs jumelles exubérantes nées-sous-le-signe-des-Gémeaux, rêvent au grand amour. Couleurs éclatantes, casting de choix, morceaux légendaires de Michel Legrand illuminent la plus grande comédie musicale du cinéma français."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231294,
+              "dateHeure": "2027-03-28T15:00:00",
               "idSalle": "GF",
               "ageMinimal": 8
+            }
+          ]
+        },
+        {
+          "idFilm": 36357,
+          "content": [
+            {
+              "idFilm": 36357,
+              "ordre": 1,
+              "titre": "E.T., l'extra-terrestre",
+              "titreVo": "E.T. the Extra-Terrestrial in His Adventure on Earth",
+              "realisateurs": "Steven Spielberg",
+              "pays": "États-Unis",
+              "annee": 1982,
+              "duree": 120,
+              "version": "VF",
+              "format": "DCP",
+              "generique": [
+                "Henry Thomas",
+                "Drew Barrymore",
+                "Dee Wallace",
+                "Peter Coyote"
+              ],
+              "miniTexte": "Condamné à l'exil, Persée doit reconquérir son royaume, affronter géants et gorgones pour sauver la princesse Andromède : les aventures du demi-dieu dans un péplum aux effets spéciaux signés Ray Harryhausen, qui revisite la mythologie grecque dans des décors au kitsch attachant."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231934,
+              "dateHeure": "2027-05-02T15:00:00",
+              "idSalle": "GF"
+            }
+          ]
+        },
+        {
+          "idFilm": 142306,
+          "content": [
+            {
+              "idFilm": 142306,
+              "ordre": 1,
+              "titre": "Enfants de la mer",
+              "art": "Les",
+              "titreVo": "Kaijū no kodomo",
+              "realisateurs": "Ayumu Watanabe",
+              "pays": "Japon",
+              "annee": 2019,
+              "duree": 111,
+              "version": "VOSTF",
+              "format": "DCP",
+              "miniTexte": "Lors d'un été qu'elle passe à l'aquarium où travaille son père, la jeune Ruka rencontre deux mystérieux frères élevés par des dugongs. D'après le manga de Daisuke Igarashi, une plongée fascinante dans les secrets de l'océan, fable écologiste et ode poétique à la nature portée par la musique du compositeur Joe Hisaishi."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231949,
+              "dateHeure": "2027-04-21T15:00:00",
+              "idSalle": "GF"
+            }
+          ]
+        },
+        {
+          "idFilm": 116906,
+          "content": [
+            {
+              "idFilm": 116906,
+              "ordre": 1,
+              "titre": "Enfants loups, Ame et Yuki",
+              "art": "Les",
+              "titreVo": "Ōkami kodomo no Ame to Yuki",
+              "realisateurs": "Mamoru Hosoda",
+              "pays": "Japon",
+              "annee": 2012,
+              "duree": 117,
+              "version": "VOSTF",
+              "format": "DCP",
+              "restauration": true,
+              "ageMinimal": 10,
+              "miniTexte": "Dans un village proche d'une forêt, une mère élève seule ses deux enfants, dont le père est un homme-loup. Hosoda réalise une chronique familiale qui parle d'amour, d'éducation, de métissage et de respect de la nature. Délicat et bouleversant, un beau film d'animation adapté par la suite en manga."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231283,
+              "dateHeure": "2027-04-18T15:00:00",
+              "idSalle": "GF",
+              "ageMinimal": 10
+            }
+          ]
+        },
+        {
+          "idFilm": 47626,
+          "content": [
+            {
+              "idFilm": 47626,
+              "ordre": 1,
+              "titre": "Fanfan la Tulipe",
+              "realisateurs": "Christian-Jaque",
+              "pays": "France-Italie",
+              "annee": 1952,
+              "duree": 102,
+              "version": "",
+              "format": "DCP",
+              "ageMinimal": 6,
+              "generique": [
+                "Gérard Philipe",
+                "Gina Lollobrigida",
+                "Noël Roquevert",
+                "Marcel Herrand"
+              ],
+              "miniTexte": "De la fougue et du panache : Fanfan, aventurier, s'engage dans l'armée de Louis XV parce qu'une gitane lui a prédit qu'il épouserait la fille du roi. Insouciant et charmeur, il multiplie les ruses et les insolences. Un grand classique du film de cape et d'épée, avec un Gérard Philipe éclatant."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231839,
+              "dateHeure": "2027-03-21T15:00:00",
+              "idSalle": "GF",
+              "ageMinimal": 6
+            }
+          ]
+        },
+        {
+          "idEvenement": 38307,
+          "content": [
+            {
+              "idFilm": 39445,
+              "ordre": 1,
+              "titre": "Fleuve aux grandes eaux",
+              "art": "Le",
+              "realisateurs": "Frédéric Back",
+              "pays": "Canada",
+              "annee": 1993,
+              "duree": 24,
+              "version": "",
+              "format": "DCP",
+              "ageMinimal": 6,
+              "miniTexte": "25 minutes de poésie, ou l'histoire du fleuve Saint-Laurent, fier emblème du Canada. Frédéric Back célèbre la beauté de la nature, décrit la faune fluviale, castors, poissons, baleines bleues, abîmée par l'Homme et la civilisation. Une plaidoirie écologiste au graphisme artisanal d'une grande douceur."
+            },
+            {
+              "idFilm": 58932,
+              "ordre": 2,
+              "titre": "Crac !",
+              "realisateurs": "Frédéric Back",
+              "pays": "Canada",
+              "annee": 1981,
+              "duree": 15,
+              "version": "",
+              "format": "DCP",
+              "ageMinimal": 6
+            },
+            {
+              "idFilm": 38605,
+              "ordre": 3,
+              "titre": "Homme qui plantait des arbres",
+              "art": "L'",
+              "realisateurs": "Frédéric Back",
+              "pays": "Canada",
+              "annee": 1987,
+              "duree": 30,
+              "version": "",
+              "format": "DCP",
+              "ageMinimal": 6
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 233753,
+              "dateHeure": "2027-05-12T15:00:00",
+              "idSalle": "GF",
+              "ageMinimal": 6
+            }
+          ]
+        },
+        {
+          "idFilm": 93375,
+          "content": [
+            {
+              "idFilm": 93375,
+              "ordre": 1,
+              "titre": "Gang de requins",
+              "titreVo": "Shark Tale",
+              "realisateurs": "Vicky Jenson, Eric Bergeron, Rob Letterman",
+              "pays": "États-Unis",
+              "annee": 2004,
+              "duree": 100,
+              "version": "VOSTF",
+              "format": "DCP",
+              "isFocus": true,
+              "miniTexte": "Lorsqu'un requin gangster meurt accidentellement, Oscar, petit poisson aux rêves de gloire, s'attribue l'exploit et devient du jour au lendemain le \"tueur de requins\" le plus célèbre du récif. Mais la victime n'est autre que le fils de Don Lino, redoutable chef de la pègre sous-marine, bien décidé à se venger. DreamWorks plonge les codes du film de mafia sous l'océan et convoque pour l'occasion Will Smith, Robert De Niro et même Martin Scorsese au doublage. _Le Parrain_ version aquarium, avec beaucoup plus de nageoires."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 233754,
+              "dateHeure": "2027-04-11T15:00:00",
+              "idSalle": "GF"
             }
           ]
         },
@@ -95,32 +357,157 @@
           ]
         },
         {
-          "idFilm": 47626,
+          "idFilm": 51561,
           "content": [
             {
-              "idFilm": 47626,
+              "idFilm": 51561,
               "ordre": 1,
-              "titre": "Fanfan la Tulipe",
-              "realisateurs": "Christian-Jaque",
-              "pays": "France-Italie",
-              "annee": 1952,
-              "duree": 102,
+              "titre": "Jacquot de Nantes",
+              "realisateurs": "Agnès Varda",
+              "pays": "France",
+              "annee": 1991,
+              "duree": 118,
               "version": "",
               "format": "DCP",
-              "ageMinimal": 6,
+              "ageMinimal": 8,
               "generique": [
-                "Gérard Philipe",
-                "Gina Lollobrigida",
-                "Noël Roquevert",
-                "Marcel Herrand"
+                "Philippe Maron",
+                "Édouard Joubeaud",
+                "Laurent Monnier"
               ],
-              "miniTexte": "De la fougue et du panache : Fanfan, aventurier, s'engage dans l'armée de Louis XV parce qu'une gitane lui a prédit qu'il épouserait la fille du roi. Insouciant et charmeur, il multiplie les ruses et les insolences. Un grand classique du film de cape et d'épée, avec un Gérard Philipe éclatant."
+              "miniTexte": "Agnès Varda replonge en images dans les souvenirs de Jacques Demy, depuis ses rêves de cinéma façonnés dès l'enfance. À travers des séquences intimes, extraits de films, ou scènes de fiction qui composent un émouvant kaléidoscope, elle retrace à petites touches la vie de l'homme, du mari, et de l'artiste."
             }
           ],
           "seances": [
             {
-              "idSeance": 231839,
-              "dateHeure": "2027-03-21T15:00:00",
+              "idSeance": 231838,
+              "dateHeure": "2027-03-14T15:00:00",
+              "idSalle": "GF",
+              "ageMinimal": 8
+            }
+          ]
+        },
+        {
+          "idFilm": 45438,
+          "content": [
+            {
+              "idFilm": 45438,
+              "ordre": 1,
+              "titre": "Jason et les Argonautes",
+              "titreVo": "Jason and the Argonauts",
+              "realisateurs": "Don Chaffey",
+              "pays": "Grande-Bretagne",
+              "annee": 1963,
+              "duree": 104,
+              "version": "VF",
+              "format": "DCP",
+              "ageMinimal": 10,
+              "generique": [
+                "Honor Blackman",
+                "Todd Armstrong",
+                "Nancy Kovack"
+              ],
+              "miniTexte": "En quête de la Toison d'or, Jason, aidé par les fidèles Argonautes, affronte les dieux, les éléments, et une foule de monstres mythologiques. Célèbre pour ses effets spéciaux et ses créatures légendaires créées par Ray Harryhausen, le père de l'animation en volume, une référence du film d'aventures fantastiques."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 230055,
+              "dateHeure": "2027-05-09T15:00:00",
+              "idSalle": "GF",
+              "ageMinimal": 10
+            }
+          ]
+        },
+        {
+          "idFilm": 34076,
+          "content": [
+            {
+              "idFilm": 34076,
+              "ordre": 1,
+              "titre": "Livre de la jungle",
+              "art": "Le",
+              "titreVo": "Jungle Book",
+              "artVo": "The",
+              "realisateurs": "Zoltan Korda",
+              "pays": "États-Unis",
+              "annee": 1942,
+              "duree": 107,
+              "version": "VOSTF",
+              "format": "35 mm",
+              "ageMinimal": 6,
+              "adaptation": "D'après le roman _Le Livre de la jungle_ de Rudyard Kipling.",
+              "generique": [
+                "Sabu",
+                "Frank Puglia",
+                "Joseph Calleia"
+              ],
+              "miniTexte": "Vingt-cinq ans avant Walt Disney, Korda adapte le classique de Rudyard Kipling, l'histoire du jeune humain Mowgli, perdu dans la jungle indienne et élevé par des loups. Aventures et exotisme : une fresque impressionnante, tournée avec de vrais animaux sauvages, aux splendides images en Technicolor."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 230391,
+              "dateHeure": "2027-05-23T15:00:00",
+              "idSalle": "GF",
+              "ageMinimal": 6
+            }
+          ]
+        },
+        {
+          "idFilm": 31258,
+          "content": [
+            {
+              "idFilm": 31258,
+              "ordre": 1,
+              "titre": "Lumières de la ville",
+              "art": "Les",
+              "titreVo": "City Lights",
+              "realisateurs": "Charles Chaplin",
+              "pays": "États-Unis",
+              "annee": 1931,
+              "duree": 87,
+              "version": "INT. FR.",
+              "format": "DCP",
+              "ageMinimal": 6,
+              "generique": [
+                "Charles Chaplin",
+                "Virginia Cherrill",
+                "Robert Parrish"
+              ],
+              "miniTexte": "Charlot tente par tous les moyens d'aider une jeune marchande de fleurs, aveugle, à retrouver la vue, et essaie ainsi différents métiers, prétextes à une kyrielle de gags et de quiproquos. Tout le talent de Chaplin au service de la poésie, dans un sommet de burlesque bouleversant."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 229924,
+              "dateHeure": "2027-05-05T15:00:00",
+              "idSalle": "GF",
+              "ageMinimal": 6
+            }
+          ]
+        },
+        {
+          "idFilm": 106512,
+          "content": [
+            {
+              "idFilm": 106512,
+              "ordre": 1,
+              "titre": "Mia et le Migou",
+              "realisateurs": "Jacques-Rémy Girerd",
+              "pays": "France-Italie-Grande-Bretagne",
+              "annee": 2008,
+              "duree": 91,
+              "version": "",
+              "format": "35 mm",
+              "ageMinimal": 6,
+              "miniTexte": "Mia, 10 ans, part à travers la montagne et la forêt d'Amérique du sud à la recherche de son père. Elle croise le chemin d'un garçon délaissé et d'un migou, créature espiègle qui protège la forêt. Un conte initiatique qui mêle aventures, écologie, famille et amitié, et aux dessins joyeusement colorés."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 228580,
+              "dateHeure": "2027-03-10T15:00:00",
               "idSalle": "GF",
               "ageMinimal": 6
             }
@@ -164,37 +551,63 @@
           ]
         },
         {
-          "idFilm": 48037,
+          "idFilm": 98360,
           "content": [
             {
-              "idFilm": 48037,
+              "idFilm": 98360,
               "ordre": 1,
-              "titre": "Demoiselles de Rochefort",
-              "art": "Les",
-              "realisateurs": "Jacques Demy",
-              "pays": "France",
-              "annee": 1967,
-              "duree": 120,
-              "version": "",
+              "titre": "Pompoko",
+              "titreVo": "Heisei tanuki gassen ponpoko",
+              "realisateurs": "Isao Takahata",
+              "pays": "Japon",
+              "annee": 1994,
+              "duree": 119,
+              "version": "VOSTF",
               "format": "DCP",
-              "restauration": true,
-              "ageMinimal": 8,
-              "generique": [
-                "Catherine Deneuve",
-                "Françoise Dorléac",
-                "Danielle Darrieux",
-                "Jacques Perrin",
-                "Gene Kelly"
-              ],
-              "miniTexte": "Delphine et Solange, sœurs jumelles exubérantes nées-sous-le-signe-des-Gémeaux, rêvent au grand amour. Couleurs éclatantes, casting de choix, morceaux légendaires de Michel Legrand illuminent la plus grande comédie musicale du cinéma français."
+              "ageMinimal": 6,
+              "miniTexte": "Les _tanuki_, petits animaux magiques des forêts, mènent une vie paisible aux côtés des humains, jusqu'au jour où arrivent des machines qui détruisent la montagne pour agrandir la ville. Une merveille d'animation des studios Ghibli signée par le grand Takahata, où l'humour se mêle à la poésie des dessins."
             }
           ],
           "seances": [
             {
-              "idSeance": 231294,
-              "dateHeure": "2027-03-28T15:00:00",
+              "idSeance": 231284,
+              "dateHeure": "2027-04-14T15:00:00",
               "idSalle": "GF",
-              "ageMinimal": 8
+              "ageMinimal": 6
+            }
+          ]
+        },
+        {
+          "idFilm": 35437,
+          "content": [
+            {
+              "idFilm": 35437,
+              "ordre": 1,
+              "titre": "Stand By Me",
+              "realisateurs": "Rob Reiner",
+              "pays": "États-Unis",
+              "annee": 1986,
+              "duree": 85,
+              "version": "VOSTF",
+              "format": "35 mm",
+              "ageMinimal": 10,
+              "adaptation": "D'après le roman _The Body_ de Stephen King.",
+              "generique": [
+                "River Phoenix",
+                "Corey Feldman",
+                "Jerry O'Connell",
+                "Wil Wheaton",
+                "Richard Dreyfuss"
+              ],
+              "miniTexte": "Oregon, été 1959. Quatres jeunes ados partent à la recherche d'un garçon de leur âge, disparu trois jours plus tôt. « Je n'ai jamais eu d'autres amis comme ceux que j'avais à 12 ans » : Rob Reiner adapte une nouvelle de Stephen King et livre un récit d'aventures, entre interdits, rêves et interrogations sur la vie. Le portrait nostalgique d'un âge tendre et difficile, porté par la chanson de Ben E. King."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231936,
+              "dateHeure": "2027-04-25T15:00:00",
+              "idSalle": "GF",
+              "ageMinimal": 10
             }
           ]
         },
@@ -267,305 +680,6 @@
           ]
         },
         {
-          "idFilm": 98360,
-          "content": [
-            {
-              "idFilm": 98360,
-              "ordre": 1,
-              "titre": "Pompoko",
-              "titreVo": "Heisei tanuki gassen ponpoko",
-              "realisateurs": "Isao Takahata",
-              "pays": "Japon",
-              "annee": 1994,
-              "duree": 119,
-              "version": "VOSTF",
-              "format": "DCP",
-              "ageMinimal": 6,
-              "miniTexte": "Les _tanuki_, petits animaux magiques des forêts, mènent une vie paisible aux côtés des humains, jusqu'au jour où arrivent des machines qui détruisent la montagne pour agrandir la ville. Une merveille d'animation des studios Ghibli signée par le grand Takahata, où l'humour se mêle à la poésie des dessins."
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 231284,
-              "dateHeure": "2027-04-14T15:00:00",
-              "idSalle": "GF",
-              "ageMinimal": 6
-            }
-          ]
-        },
-        {
-          "idFilm": 116906,
-          "content": [
-            {
-              "idFilm": 116906,
-              "ordre": 1,
-              "titre": "Enfants loups, Ame et Yuki",
-              "art": "Les",
-              "titreVo": "Ōkami kodomo no Ame to Yuki",
-              "realisateurs": "Mamoru Hosoda",
-              "pays": "Japon",
-              "annee": 2012,
-              "duree": 117,
-              "version": "VOSTF",
-              "format": "DCP",
-              "restauration": true,
-              "ageMinimal": 10,
-              "miniTexte": "Dans un village proche d'une forêt, une mère élève seule ses deux enfants, dont le père est un homme-loup. Hosoda réalise une chronique familiale qui parle d'amour, d'éducation, de métissage et de respect de la nature. Délicat et bouleversant, un beau film d'animation adapté par la suite en manga."
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 231283,
-              "dateHeure": "2027-04-18T15:00:00",
-              "idSalle": "GF",
-              "ageMinimal": 10
-            }
-          ]
-        },
-        {
-          "idFilm": 142306,
-          "content": [
-            {
-              "idFilm": 142306,
-              "ordre": 1,
-              "titre": "Enfants de la mer",
-              "art": "Les",
-              "titreVo": "Kaijū no kodomo",
-              "realisateurs": "Ayumu Watanabe",
-              "pays": "Japon",
-              "annee": 2019,
-              "duree": 111,
-              "version": "VOSTF",
-              "format": "DCP",
-              "miniTexte": "Lors d'un été qu'elle passe à l'aquarium où travaille son père, la jeune Ruka rencontre deux mystérieux frères élevés par des dugongs. D'après le manga de Daisuke Igarashi, une plongée fascinante dans les secrets de l'océan, fable écologiste et ode poétique à la nature portée par la musique du compositeur Joe Hisaishi."
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 231949,
-              "dateHeure": "2027-04-21T15:00:00",
-              "idSalle": "GF"
-            }
-          ]
-        },
-        {
-          "idFilm": 35437,
-          "content": [
-            {
-              "idFilm": 35437,
-              "ordre": 1,
-              "titre": "Stand By Me",
-              "realisateurs": "Rob Reiner",
-              "pays": "États-Unis",
-              "annee": 1986,
-              "duree": 85,
-              "version": "VOSTF",
-              "format": "35 mm",
-              "ageMinimal": 10,
-              "adaptation": "D'après le roman _The Body_ de Stephen King.",
-              "generique": [
-                "River Phoenix",
-                "Corey Feldman",
-                "Jerry O'Connell",
-                "Wil Wheaton",
-                "Richard Dreyfuss"
-              ],
-              "miniTexte": "Oregon, été 1959. Quatres jeunes ados partent à la recherche d'un garçon de leur âge, disparu trois jours plus tôt. « Je n'ai jamais eu d'autres amis comme ceux que j'avais à 12 ans » : Rob Reiner adapte une nouvelle de Stephen King et livre un récit d'aventures, entre interdits, rêves et interrogations sur la vie. Le portrait nostalgique d'un âge tendre et difficile, porté par la chanson de Ben E. King."
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 231936,
-              "dateHeure": "2027-04-25T15:00:00",
-              "idSalle": "GF",
-              "ageMinimal": 10
-            }
-          ]
-        },
-        {
-          "idFilm": 64274,
-          "content": [
-            {
-              "idFilm": 64274,
-              "ordre": 1,
-              "titre": "Château des singes",
-              "art": "Le",
-              "realisateurs": "Jean-François Laguionie",
-              "pays": "France-Grande-Bretagne-Allemagne-Hongrie",
-              "annee": 1999,
-              "duree": 75,
-              "version": "",
-              "format": "DCP",
-              "ageMinimal": 4,
-              "adaptation": "D'après le roman _Le Baron perché_ d'Italo Calvino.",
-              "miniTexte": "Kom, un singe facétieux, vit perché dans les arbres avec son peuple, jusqu'au jour où sa curiosité l'entraîne dans le monde d'en bas. Laguionie, souvent cité comme disciple de Paul Grimault, met son savoir-faire au service d'un récit initiatique aux dessins et aux couleurs délicats, une invitation à la nouveauté doublée d'une parabole sur la tolérance."
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 229756,
-              "dateHeure": "2027-04-28T15:00:00",
-              "idSalle": "GF",
-              "ageMinimal": 4
-            }
-          ]
-        },
-        {
-          "idFilm": 36357,
-          "content": [
-            {
-              "idFilm": 36357,
-              "ordre": 1,
-              "titre": "E.T., l'extra-terrestre",
-              "titreVo": "E.T. the Extra-Terrestrial in His Adventure on Earth",
-              "realisateurs": "Steven Spielberg",
-              "pays": "États-Unis",
-              "annee": 1982,
-              "duree": 120,
-              "version": "VF",
-              "format": "DCP",
-              "generique": [
-                "Henry Thomas",
-                "Drew Barrymore",
-                "Dee Wallace",
-                "Peter Coyote"
-              ],
-              "miniTexte": "Condamné à l'exil, Persée doit reconquérir son royaume, affronter géants et gorgones pour sauver la princesse Andromède : les aventures du demi-dieu dans un péplum aux effets spéciaux signés Ray Harryhausen, qui revisite la mythologie grecque dans des décors au kitsch attachant."
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 231934,
-              "dateHeure": "2027-05-02T15:00:00",
-              "idSalle": "GF"
-            }
-          ]
-        },
-        {
-          "idFilm": 31258,
-          "content": [
-            {
-              "idFilm": 31258,
-              "ordre": 1,
-              "titre": "Lumières de la ville",
-              "art": "Les",
-              "titreVo": "City Lights",
-              "realisateurs": "Charles Chaplin",
-              "pays": "États-Unis",
-              "annee": 1931,
-              "duree": 87,
-              "version": "INT. FR.",
-              "format": "DCP",
-              "ageMinimal": 6,
-              "generique": [
-                "Charles Chaplin",
-                "Virginia Cherrill",
-                "Robert Parrish"
-              ],
-              "miniTexte": "Charlot tente par tous les moyens d'aider une jeune marchande de fleurs, aveugle, à retrouver la vue, et essaie ainsi différents métiers, prétextes à une kyrielle de gags et de quiproquos. Tout le talent de Chaplin au service de la poésie, dans un sommet de burlesque bouleversant."
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 229924,
-              "dateHeure": "2027-05-05T15:00:00",
-              "idSalle": "GF",
-              "ageMinimal": 6
-            }
-          ]
-        },
-        {
-          "idFilm": 45438,
-          "content": [
-            {
-              "idFilm": 45438,
-              "ordre": 1,
-              "titre": "Jason et les Argonautes",
-              "titreVo": "Jason and the Argonauts",
-              "realisateurs": "Don Chaffey",
-              "pays": "Grande-Bretagne",
-              "annee": 1963,
-              "duree": 104,
-              "version": "VF",
-              "format": "DCP",
-              "ageMinimal": 10,
-              "generique": [
-                "Honor Blackman",
-                "Todd Armstrong",
-                "Nancy Kovack"
-              ],
-              "miniTexte": "En quête de la Toison d'or, Jason, aidé par les fidèles Argonautes, affronte les dieux, les éléments, et une foule de monstres mythologiques. Célèbre pour ses effets spéciaux et ses créatures légendaires créées par Ray Harryhausen, le père de l'animation en volume, une référence du film d'aventures fantastiques."
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 230055,
-              "dateHeure": "2027-05-09T15:00:00",
-              "idSalle": "GF",
-              "ageMinimal": 10
-            }
-          ]
-        },
-        {
-          "idFilm": 39445,
-          "content": [
-            {
-              "idFilm": 39445,
-              "ordre": 1,
-              "titre": "Fleuve aux grandes eaux",
-              "art": "Le",
-              "realisateurs": "Frédéric Back",
-              "pays": "Canada",
-              "annee": 1993,
-              "duree": 24,
-              "version": "",
-              "format": "DCP",
-              "ageMinimal": 6,
-              "miniTexte": "25 minutes de poésie, ou l'histoire du fleuve Saint-Laurent, fier emblème du Canada. Frédéric Back célèbre la beauté de la nature, décrit la faune fluviale, castors, poissons, baleines bleues, abîmée par l'Homme et la civilisation. Une plaidoirie écologiste au graphisme artisanal d'une grande douceur."
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 230092,
-              "dateHeure": "2027-05-12T15:00:00",
-              "idSalle": "GF",
-              "ageMinimal": 6
-            }
-          ]
-        },
-        {
-          "idFilm": 57769,
-          "content": [
-            {
-              "idFilm": 57769,
-              "ordre": 1,
-              "titre": "Cadet d'eau douce",
-              "titreVo": "Steamboat Bill, Jr.",
-              "realisateurs": "Buster Keaton, Charles F. Riesner",
-              "pays": "États-Unis",
-              "annee": 1928,
-              "duree": 70,
-              "version": "INT. FR.",
-              "format": "DCP",
-              "ageMinimal": 6,
-              "generique": [
-                "Buster Keaton",
-                "Ernest Torrence",
-                "Marion Byron"
-              ],
-              "miniTexte": "Le génial Buster Keaton dans le rôle d'un marinier confronté à un cyclone et aux machines récalcitrantes, à bord d'un bateau vapeur sur le Mississippi. De la poésie et de la folie, et une des plus célèbres scènes du burlesque, où Buster esquive de justesse la façade d'une maison."
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 230223,
-              "dateHeure": "2027-05-16T15:00:00",
-              "idSalle": "GF",
-              "ageMinimal": 6
-            }
-          ]
-        },
-        {
           "idFilm": 115539,
           "content": [
             {
@@ -593,41 +707,6 @@
             {
               "idSeance": 231800,
               "dateHeure": "2027-05-19T15:00:00",
-              "idSalle": "GF",
-              "ageMinimal": 6
-            }
-          ]
-        },
-        {
-          "idFilm": 34076,
-          "content": [
-            {
-              "idFilm": 34076,
-              "ordre": 1,
-              "titre": "Livre de la jungle",
-              "art": "Le",
-              "titreVo": "Jungle Book",
-              "artVo": "The",
-              "realisateurs": "Zoltan Korda",
-              "pays": "États-Unis",
-              "annee": 1942,
-              "duree": 107,
-              "version": "VOSTF",
-              "format": "35 mm",
-              "ageMinimal": 6,
-              "adaptation": "D'après le roman _Le Livre de la jungle_ de Rudyard Kipling.",
-              "generique": [
-                "Sabu",
-                "Frank Puglia",
-                "Joseph Calleia"
-              ],
-              "miniTexte": "Vingt-cinq ans avant Walt Disney, Korda adapte le classique de Rudyard Kipling, l'histoire du jeune humain Mowgli, perdu dans la jungle indienne et élevé par des loups. Aventures et exotisme : une fresque impressionnante, tournée avec de vrais animaux sauvages, aux splendides images en Technicolor."
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 230391,
-              "dateHeure": "2027-05-23T15:00:00",
               "idSalle": "GF",
               "ageMinimal": 6
             }
