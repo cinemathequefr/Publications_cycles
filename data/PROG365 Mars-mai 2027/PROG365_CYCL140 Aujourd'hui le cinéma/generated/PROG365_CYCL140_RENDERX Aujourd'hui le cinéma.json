@@ -67,6 +67,57 @@
     },
     {
       "tri": 4,
+      "titreSousCycle": "Repérages",
+      "items": [
+        {
+          "idEvenement": 38605,
+          "content": [
+            {
+              "idFilm": 156208,
+              "ordre": 1,
+              "titre": "Ontario",
+              "realisateurs": "[réalisateur manquant]",
+              "pays": "France",
+              "annee": 2026
+            },
+            {
+              "idFilm": 156209,
+              "ordre": 2,
+              "titre": "Semaine de quatre jours",
+              "art": "La",
+              "realisateurs": "[réalisateur manquant]",
+              "pays": "France",
+              "annee": 2026
+            },
+            {
+              "idFilm": 156210,
+              "ordre": 3,
+              "titre": "Mira",
+              "realisateurs": "[réalisateur manquant]",
+              "pays": "France-Brésil",
+              "annee": 2026
+            },
+            {
+              "idFilm": 156211,
+              "ordre": 4,
+              "titre": "Dans la chambre",
+              "realisateurs": "[réalisateur manquant]",
+              "pays": "France",
+              "annee": 2025
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 229227,
+              "dateHeure": "2027-04-05T19:30:00",
+              "idSalle": "JE"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tri": 4,
       "titreSousCycle": "Garance Kim",
       "items": [
         {
@@ -244,6 +295,33 @@
               "dateHeure": "2027-05-24T19:30:00",
               "idSalle": "JE",
               "mention": "Séance suivie d'une discussion avec Cyril Brody"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tri": 4,
+      "titreSousCycle": "Fondation Gan pour le cinéma : Hélène Rosselet-Ruiz",
+      "items": [
+        {
+          "idFilm": 156205,
+          "content": [
+            {
+              "idFilm": 156205,
+              "ordre": 1,
+              "titre": "Triangle d'or",
+              "art": "Le",
+              "realisateurs": "Hélène Rosselet-Ruiz",
+              "pays": "France",
+              "annee": 2026
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 233750,
+              "dateHeure": "2027-05-31T19:30:00",
+              "idSalle": "JE"
             }
           ]
         }
