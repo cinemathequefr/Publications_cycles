@@ -1,7 +1,7 @@
 {
   "datesCycle": [
     "2027-03-31T20:00:00",
-    "2027-04-25T14:30:00"
+    "2027-04-25T17:15:00"
   ],
   "textePresentation": "> En parallèle de notre grande exposition consacrée aux _Dents de la mer_, le chef-d'œuvre de Steven Spielberg, retour sur un sous-genre qui aura vu quelques auteurs apprivoiser la bête avec maestria (Howard Hawks, Samuel Fuller, Jaume Collet-Serra, Andrew Traucki...) ou d'autres s'y casser les dents et rejoindre les profondeurs réjouissantes du cinéma Bis.",
   "sousCycles": [
@@ -218,48 +218,32 @@
           ]
         },
         {
-          "groupe": [
+          "idFilm": 45137,
+          "content": [
             {
               "idFilm": 45137,
-              "content": [
-                {
-                  "idFilm": 45137,
-                  "ordre": 1,
-                  "titre": "Rencontres du troisième type",
-                  "titreVo": "Close Encounters of the Third Kind",
-                  "realisateurs": "Steven Spielberg",
-                  "pays": "États-Unis",
-                  "annee": 1977,
-                  "duree": 137,
-                  "version": "VOSTF",
-                  "format": "DCP",
-                  "generique": [
-                    "Richard Dreyfuss",
-                    "François Truffaut",
-                    "Teri Garr"
-                  ],
-                  "miniTexte": "Après la terre de _Duel_ et la mer de _Jaws_, Spielberg tourne son regard vers le ciel. Fasciné par _2001 : L'Odyssée de l'espace_, il convoque les effets spéciaux de Douglas Trumbull et la présence humaniste de François Truffaut pour imaginer une rencontre extraterrestre loin des fantasmes d'invasion des _fifties_. Une féerie de science-fiction, portée par une foi contagieuse dans le cinéma et sa capacité à rendre l'impossible possible."
-                }
-              ]
-            },
-            {
-              "idEvenement": 38346,
-              "content": [
-                {
-                  "idConf": 38346,
-                  "ordre": 2,
-                  "titre": "Dialogue avec Matthieu Orléan",
-                  "typeConference": "Dialogue"
-                }
+              "ordre": 1,
+              "titre": "Rencontres du troisième type",
+              "titreVo": "Close Encounters of the Third Kind",
+              "realisateurs": "Steven Spielberg",
+              "pays": "États-Unis",
+              "annee": 1977,
+              "duree": 137,
+              "version": "VOSTF",
+              "format": "DCP",
+              "generique": [
+                "Richard Dreyfuss",
+                "François Truffaut",
+                "Teri Garr"
               ],
-              "seances": [
-                {
-                  "idSeance": 231787,
-                  "typeAssoc": 118,
-                  "dateHeure": "2027-04-25T14:30:00",
-                  "idSalle": "HL"
-                }
-              ]
+              "miniTexte": "Après la terre de _Duel_ et la mer de _Jaws_, Spielberg tourne son regard vers le ciel. Fasciné par _2001 : L'Odyssée de l'espace_, il convoque les effets spéciaux de Douglas Trumbull et la présence humaniste de François Truffaut pour imaginer une rencontre extraterrestre loin des fantasmes d'invasion des _fifties_. Une féerie de science-fiction, portée par une foi contagieuse dans le cinéma et sa capacité à rendre l'impossible possible."
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231787,
+              "dateHeure": "2027-04-25T14:30:00",
+              "idSalle": "HL"
             }
           ]
         },
@@ -294,6 +278,29 @@
           ]
         }
       ]
+    },
+    {
+      "tri": 4,
+      "titreSousCycle": "Rencontres et conférences",
+      "items": [
+        {
+          "idConf": 38346,
+          "content": [
+            {
+              "idConf": 38346,
+              "titre": "Dialogue avec Matthieu Orléan",
+              "typeConference": "Dialogue"
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 230802,
+              "dateHeure": "2027-04-25T17:15:00",
+              "idSalle": "HL"
+            }
+          ]
+        }
+      ]
     }
   ],
   "syntheseAction": {
@@ -304,9 +311,8 @@
         "dateHeure": "2027-04-03T14:30:00"
       },
       {
-        "titreFilms": "Rencontres du troisième type",
         "mention": "avec Matthieu Orléan",
-        "dateHeure": "2027-04-25T14:30:00"
+        "dateHeure": "2027-04-25T17:15:00"
       }
     ]
   }
