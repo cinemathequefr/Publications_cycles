@@ -39,31 +39,49 @@
           ]
         },
         {
-          "idFilm": 104786,
-          "content": [
+          "groupe": [
             {
               "idFilm": 104786,
-              "ordre": 1,
-              "titre": "Lake Tahoe",
-              "realisateurs": "Fernando Eimbcke",
-              "pays": "Mexique",
-              "annee": 2008,
-              "duree": 85,
-              "version": "",
-              "format": "DCP",
-              "generique": [
-                "Diego Cataño",
-                "Hector Herrera",
-                "Daniela Valentine"
-              ],
-              "miniTexte": "À la recherche d'une pièce détachée pour réparer la voiture familiale qu'il vient d'emboutir, Juan arpente les rues désertes de sa ville. Au fil de rencontres cocasses, la quête mécanique se transforme en crise existentielle. Le drame intime, jamais nommé, affleure peu à peu dans une mise en scène épurée : plans fixes, étirés, entrecoupés de noirs, comme autant d'instants d'égarement ou d'impuissance, composent un film tendre sur l'absence, le deuil et la lente reconstruction."
-            }
-          ],
-          "seances": [
+              "content": [
+                {
+                  "idFilm": 104786,
+                  "ordre": 1,
+                  "titre": "Lake Tahoe",
+                  "realisateurs": "Fernando Eimbcke",
+                  "pays": "Mexique",
+                  "annee": 2008,
+                  "duree": 85,
+                  "version": "",
+                  "format": "DCP",
+                  "generique": [
+                    "Diego Cataño",
+                    "Hector Herrera",
+                    "Daniela Valentine"
+                  ],
+                  "miniTexte": "À la recherche d'une pièce détachée pour réparer la voiture familiale qu'il vient d'emboutir, Juan arpente les rues désertes de sa ville. Au fil de rencontres cocasses, la quête mécanique se transforme en crise existentielle. Le drame intime, jamais nommé, affleure peu à peu dans une mise en scène épurée : plans fixes, étirés, entrecoupés de noirs, comme autant d'instants d'égarement ou d'impuissance, composent un film tendre sur l'absence, le deuil et la lente reconstruction."
+                }
+              ]
+            },
             {
-              "idSeance": 231986,
-              "dateHeure": "2027-05-08T15:00:00",
-              "idSalle": "GF"
+              "idEvenement": 38165,
+              "content": [
+                {
+                  "idConf": 38165,
+                  "ordre": 2,
+                  "titre": "Fernando Eimbcke par Fernando Eimbcke, une leçon de cinéma ",
+                  "typeConference": "Dialogue",
+                  "mentionAnimation": "Animée par XXXXX",
+                  "miniTexte": "« Je pense que nous vivons l'une des meilleures périodes du cinéma mexicain. Si on la compare à l'âge d'or du cinéma mexicain (dans les années 40 et 50), il y a quelques similitudes, mais les thèmes sont aujourd'hui bien plus variés. C'est important d'avoir des gens comme Alfonso Cuarón et Alejandro González Iñárritu qui font de grands films, et en même temps, il y a des documentaristes et des réalisateurs comme Carlos Reygadas qui font des films plus modestes et inventent une nouvelle forme de cinéma. Je pense faire partie d'une génération très importante. » (Fernando Eimbcke)"
+                }
+              ],
+              "seances": [
+                {
+                  "idSeance": 231986,
+                  "typeAssoc": 118,
+                  "dateHeure": "2027-05-08T15:00:00",
+                  "idSalle": "GF"
+                }
+              ]
             }
           ]
         },
@@ -158,31 +176,6 @@
           ]
         }
       ]
-    },
-    {
-      "tri": 4,
-      "titreSousCycle": "Rencontres et conférences",
-      "items": [
-        {
-          "idConf": 38165,
-          "content": [
-            {
-              "idConf": 38165,
-              "titre": "Fernando Eimbcke par Fernando Eimbcke, une leçon de cinéma ",
-              "typeConference": "Dialogue",
-              "mentionAnimation": "Animée par XXXXX",
-              "miniTexte": "« Je pense que nous vivons l'une des meilleures périodes du cinéma mexicain. Si on la compare à l'âge d'or du cinéma mexicain (dans les années 40 et 50), il y a quelques similitudes, mais les thèmes sont aujourd'hui bien plus variés. C'est important d'avoir des gens comme Alfonso Cuarón et Alejandro González Iñárritu qui font de grands films, et en même temps, il y a des documentaristes et des réalisateurs comme Carlos Reygadas qui font des films plus modestes et inventent une nouvelle forme de cinéma. Je pense faire partie d'une génération très importante. » (Fernando Eimbcke)"
-            }
-          ],
-          "seances": [
-            {
-              "idSeance": 231186,
-              "dateHeure": "2027-05-08T16:30:00",
-              "idSalle": "GF"
-            }
-          ]
-        }
-      ]
     }
   ],
   "syntheseAction": {
@@ -195,8 +188,9 @@
     ],
     "Séance avec dialogue": [
       {
+        "titreFilms": "Lake Tahoe",
         "mention": "Fernando Eimbcke par Fernando Eimbcke, une leçon de cinéma ",
-        "dateHeure": "2027-05-08T16:30:00"
+        "dateHeure": "2027-05-08T15:00:00"
       }
     ],
     "Séance présentée": [
