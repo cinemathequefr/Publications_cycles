@@ -250,7 +250,8 @@
             {
               "idSeance": 231846,
               "dateHeure": "2027-05-08T17:45:00",
-              "idSalle": "JE"
+              "idSalle": "JE",
+              "mention": "Séance présentée par Bastian Meiresonne"
             }
           ]
         },
@@ -311,7 +312,8 @@
             {
               "idSeance": 231847,
               "dateHeure": "2027-05-08T20:30:00",
-              "idSalle": "JE"
+              "idSalle": "JE",
+              "mention": "Séance présentée par Bastian Meiresonne"
             }
           ]
         },
@@ -342,7 +344,8 @@
             {
               "idSeance": 230040,
               "dateHeure": "2027-05-08T15:30:00",
-              "idSalle": "JE"
+              "idSalle": "JE",
+              "mention": "Séance présentée par Bastian Meiresonne"
             }
           ]
         },
@@ -467,7 +470,8 @@
             {
               "idSeance": 233682,
               "dateHeure": "2027-05-09T17:30:00",
-              "idSalle": "GF"
+              "idSalle": "GF",
+              "mention": "Séance présentée par Bastian Meiresonne"
             }
           ]
         },
@@ -561,7 +565,8 @@
             {
               "idSeance": 233683,
               "dateHeure": "2027-05-09T15:00:00",
-              "idSalle": "JE"
+              "idSalle": "JE",
+              "mention": "Séance présentée par Bastian Meiresonne"
             }
           ]
         },
@@ -885,5 +890,33 @@
       ]
     }
   ],
-  "syntheseAction": {}
+  "syntheseAction": {
+    "Séances présentées": [
+      {
+        "titreFilms": "Dream",
+        "mention": "par Bastian Meiresonne",
+        "dateHeure": "2027-05-08T15:30:00"
+      },
+      {
+        "titreFilms": "Confession d'une étudiante",
+        "mention": "par Bastian Meiresonne",
+        "dateHeure": "2027-05-08T17:45:00"
+      },
+      {
+        "titreFilms": "Dongsimcho",
+        "mention": "par Bastian Meiresonne",
+        "dateHeure": "2027-05-08T20:30:00"
+      },
+      {
+        "titreFilms": "Madam White Snake",
+        "mention": "par Bastian Meiresonne",
+        "dateHeure": "2027-05-09T15:00:00"
+      },
+      {
+        "titreFilms": "Le Jardin des sœurs",
+        "mention": "par Bastian Meiresonne",
+        "dateHeure": "2027-05-09T17:30:00"
+      }
+    ]
+  }
 }
