@@ -14,7 +14,7 @@
           "content": [
             {
               "idFilm": 41322,
-              "ordre": 1,
+              "ordre": 2,
               "titre": "All Night Long",
               "realisateurs": "Basil Dearden",
               "pays": "Grande-Bretagne",
@@ -29,7 +29,16 @@
                 "Betsy Blair",
                 "Richard Attenborough"
               ],
-              "miniTexte": "Libre adaptation d'_Othello_ transposée dans l'univers des clubs de jazz londoniens des années 60, _All Night Long_ suit les turpitudes d'un groupe de musiciens en proie à la soif de pouvoir et à la jalousie. Un psychodrame audacieux qui évoque les angoisses du moment, et dans lequel se croisent quelques légendes du jazz (Charles Mingus, Dave Brubeck)."
+              "miniTexte": "Libre adaptation d'_Othello_ transposée dans l'univers des clubs de jazz londoniens des années 60, _All Night Long_ suit les turpitudes d'un groupe de musiciens en proie à la soif de pouvoir et à la jalousie. Un psychodrame audacieux qui évoque les angoisses du moment, et dans lequel se croisent quelques légendes du jazz (Charles Mingus, Dave Brubeck).",
+              "precedeSuivi": [
+                [
+                  [
+                    "Symphony of Swing",
+                    null
+                  ]
+                ],
+                []
+              ]
             }
           ],
           "seances": [
@@ -1589,6 +1598,40 @@
           ]
         },
         {
+          "idFilm": 156119,
+          "content": [
+            {
+              "idFilm": 156119,
+              "ordre": 1,
+              "titre": "Symphony of Swing",
+              "realisateurs": "Joseph Henabery",
+              "pays": "États-Unis",
+              "annee": 1939,
+              "duree": 9,
+              "version": "VOSTF",
+              "format": "",
+              "miniTexte": "Artie Shaw et son orchestre interprètent leurs plus grands tubes. Inscrit sur la Liste noire pour ses prises de position progressistes, le célèbre clarinettiste choisira de s'exiler un temps en Espagne dans les années 50.",
+              "precedeSuivi": [
+                [],
+                [
+                  [
+                    "All Night Long",
+                    null
+                  ]
+                ]
+              ]
+            }
+          ],
+          "seances": [
+            {
+              "idSeance": 231187,
+              "dateHeure": "2027-03-11T20:30:00",
+              "idSalle": "GF",
+              "mention": "Séance présentée par Ehsan Khoshbakht"
+            }
+          ]
+        },
+        {
           "idFilm": 79578,
           "content": [
             {
@@ -1792,7 +1835,7 @@
         "dateHeure": "2027-03-11T18:00:00"
       },
       {
-        "titreFilms": "All Night Long",
+        "titreFilms": "Symphony of Swing / All Night Long",
         "mention": "par Ehsan Khoshbakht",
         "dateHeure": "2027-03-11T20:30:00"
       },
